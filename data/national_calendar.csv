@@ -1,0 +1,41 @@
+﻿species_pt,species_en,open_from_1,open_to_1,open_from_2,open_to_2,trout_water_open_from_1,trout_water_open_to_1,trout_water_open_from_2,trout_water_open_to_2,retention,min_size_cm,source
+"Alburno, ablete",Bleak,01-01,12-31,,,03-01,07-31,,,return to water prohibited,,https://www.icnf.pt/api/file/doc/87075de8bab93a1c
+"Achigã – still water (reservoirs, ponds)",Largemouth bass,01-01,03-15,05-15,12-31,03-01,03-15,05-15,07-31,may be kept,20,https://www.icnf.pt/api/file/doc/87075de8bab93a1c
+Achigã – running water,Largemouth bass,01-01,12-31,,,03-01,07-31,,,return to water prohibited,,https://www.icnf.pt/api/file/doc/87075de8bab93a1c
+Barbo-comum,Common barbel,01-01,03-15,06-15,12-31,03-01,03-15,06-15,07-31,may be kept,20,https://www.icnf.pt/api/file/doc/87075de8bab93a1c
+Barbo-de-cabeça-pequena,Small-headed barbel,01-01,03-15,06-15,12-31,03-01,03-15,06-15,07-31,may be kept,20,https://www.icnf.pt/api/file/doc/87075de8bab93a1c
+Barbo de Steindachner ou intermédio,Steindachner’s barbel,01-01,03-15,06-15,12-31,03-01,03-15,06-15,07-31,may be kept,20,https://www.icnf.pt/api/file/doc/87075de8bab93a1c
+Barbo do Sul,Southern barbel,01-01,03-15,06-15,12-31,03-01,03-15,06-15,07-31,release mandatory,,https://www.icnf.pt/api/file/doc/87075de8bab93a1c
+"Barbo trombeteiro, cumba",Cumba barbel,01-01,03-15,06-15,12-31,03-01,03-15,06-15,07-31,release mandatory,,https://www.icnf.pt/api/file/doc/87075de8bab93a1c
+Boga-comum,Iberian nase,01-01,03-15,06-15,12-31,03-01,03-15,06-15,07-31,may be kept,15,https://www.icnf.pt/api/file/doc/87075de8bab93a1c
+Boga do Norte,Northern nase,01-01,03-15,06-15,12-31,03-01,03-15,06-15,07-31,may be kept,15,https://www.icnf.pt/api/file/doc/87075de8bab93a1c
+Boga do Guadiana,Guadiana nase,01-01,03-15,06-15,12-31,03-01,03-15,06-15,07-31,release mandatory,,https://www.icnf.pt/api/file/doc/87075de8bab93a1c
+Bordalo,Bordalo,01-01,03-15,06-15,12-31,03-01,03-15,06-15,07-31,release mandatory,,https://www.icnf.pt/api/file/doc/87075de8bab93a1c
+Carpa,Carp,01-01,12-31,,,03-01,07-31,,,"return prohibited in rivers, except stretches conceded for sport fishing",,https://www.icnf.pt/api/file/doc/87075de8bab93a1c
+Chanchito,Chameleon cichlid,01-01,12-31,,,03-01,07-31,,,return to water prohibited,,https://www.icnf.pt/api/file/doc/87075de8bab93a1c
+Escalo do Norte,Northern Iberian chub,01-01,03-15,06-15,12-31,03-01,03-15,06-15,07-31,may be kept,12,https://www.icnf.pt/api/file/doc/87075de8bab93a1c
+Escalo do Sul,Southern Iberian chub,01-01,03-15,06-15,12-31,03-01,03-15,06-15,07-31,release mandatory,,https://www.icnf.pt/api/file/doc/87075de8bab93a1c
+Góbio,Gudgeon,01-01,12-31,,,03-01,07-31,,,return to water prohibited,,https://www.icnf.pt/api/file/doc/87075de8bab93a1c
+Lúcio,Pike,01-01,12-31,,,03-01,07-31,,,return to water prohibited,,https://www.icnf.pt/api/file/doc/87075de8bab93a1c
+Lucioperca,Zander,01-01,12-31,,,03-01,07-31,,,return to water prohibited,,https://www.icnf.pt/api/file/doc/87075de8bab93a1c
+Peixe-gato-americano,Channel catfish,01-01,12-31,,,03-01,07-31,,,return to water prohibited,,https://www.icnf.pt/api/file/doc/87075de8bab93a1c
+Peixe-gato-negro,Black bullhead,01-01,12-31,,,03-01,07-31,,,return to water prohibited,,https://www.icnf.pt/api/file/doc/87075de8bab93a1c
+Peixe-rei,Sand smelt,01-01,12-31,,,03-01,07-31,,,may be kept,,https://www.icnf.pt/api/file/doc/87075de8bab93a1c
+Perca-europeia,European perch,01-01,12-31,,,03-01,07-31,,,return to water prohibited,,https://www.icnf.pt/api/file/doc/87075de8bab93a1c
+Perca-sol,Pumpkinseed,01-01,12-31,,,03-01,07-31,,,return to water prohibited,,https://www.icnf.pt/api/file/doc/87075de8bab93a1c
+Pimpão,Goldfish / crucian carp,01-01,12-31,,,03-01,07-31,,,"return prohibited in rivers, except stretches conceded for sport fishing",,https://www.icnf.pt/api/file/doc/87075de8bab93a1c
+Pimpão-cinzento,Prussian carp,01-01,12-31,,,03-01,07-31,,,return to water prohibited,,https://www.icnf.pt/api/file/doc/87075de8bab93a1c
+Ruivaco,Ruivaco,01-01,03-15,06-15,12-31,03-01,03-15,06-15,07-31,release mandatory,,https://www.icnf.pt/api/file/doc/87075de8bab93a1c
+"Rutilo, ruivo, gardon",Roach,01-01,12-31,,,03-01,07-31,,,return to water prohibited,,https://www.icnf.pt/api/file/doc/87075de8bab93a1c
+"Tainha, fataça, muge",Mullet,01-01,12-31,,,03-01,07-31,,,may be kept,28,https://www.icnf.pt/api/file/doc/87075de8bab93a1c
+"Tainha-olhalvo, saltor",Thicklip/thinlip mullet,01-01,12-31,,,03-01,07-31,,,may be kept,45,https://www.icnf.pt/api/file/doc/87075de8bab93a1c
+Tenca,Tench,01-01,12-31,,,03-01,07-31,,,may be kept,,https://www.icnf.pt/api/file/doc/87075de8bab93a1c
+Truta arco-íris,Rainbow trout,01-01,12-31,,,03-01,07-31,,,return prohibited in rivers,,https://www.icnf.pt/api/file/doc/87075de8bab93a1c
+"Truta-de-rio, truta fário",Brown trout,03-01,07-31,,,03-01,07-31,,,may be kept,20,https://www.icnf.pt/api/file/doc/87075de8bab93a1c
+Siluro,Wels catfish,01-01,12-31,,,,,return to water prohibited,,https://www.icnf.pt/api/file/doc/87075de8bab93a1c,,
+Lagostim-sinal,Signal crayfish,01-01,12-31,,,,,return to water prohibited,,https://www.icnf.pt/api/file/doc/87075de8bab93a1c,,
+Lagostim-vermelho-da-Luisiana,Red swamp crayfish,01-01,12-31,,,,,return to water prohibited,,https://www.icnf.pt/api/file/doc/87075de8bab93a1c,,
+Caranguejo-peludo-chinês,Chinese mitten crab,01-01,12-31,,,,,return to water prohibited,,https://www.icnf.pt/api/file/doc/87075de8bab93a1c,,
+Enguia,Eel,,,,,recreational fishing not allowed,,https://www.icnf.pt/api/file/doc/87075de8bab93a1c,,,,
+Truta marisca,Sea trout,,,,,recreational fishing not allowed,,https://www.icnf.pt/api/file/doc/87075de8bab93a1c,,,,
+Salmão,Salmon,,,,,recreational fishing not allowed,,https://www.icnf.pt/api/file/doc/87075de8bab93a1c,,,,

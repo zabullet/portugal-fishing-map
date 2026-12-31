@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>Portugal fishing zones</title>
+<meta name="description" content="Unofficial map of the 244 managed freshwater fishing zones in mainland Portugal. See what is open on a date, in English, Spanish and Portuguese.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="leaflet.css">
+<style>
+@font-face{font-family:Overpass;src:url(overpass.woff2) format("woff2");font-weight:100 900;font-display:swap}
+:root{color-scheme:light dark;--bg:light-dark(#fffefa,#13262f);--ink:light-dark(#13242e,#eaf1ee);--soft:light-dark(#50626c,#a9bcc2);--line:light-dark(#d5d9cf,#2c444f);--sea:light-dark(#bfe3ee,#0a161d);--hit:light-dark(#eef4ec,#1c3540);--link:light-dark(#9c0f51,#ff9cc8);
+--open:light-dark(#0a55b5,#62b0ff);--closed:light-dark(#b3341f,#ff8f78);--check:light-dark(#8a5a00,#ffc857);--none:light-dark(#66737a,#93a5ab)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html,body{height:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.45 Overpass,"Segoe UI",system-ui,sans-serif;overflow:hidden}
+#app{height:100%;display:grid;grid-template-columns:minmax(330px,400px) minmax(0,1fr)}
+#panel{display:flex;flex-direction:column;height:100%;min-height:0;border-inline-end:1px solid var(--line);background:var(--bg);z-index:2}
+#map{background:var(--sea);height:100%;font:inherit;z-index:1}
+h1{font-size:23px;line-height:1.1;font-weight:800;margin:0 0 10px}
+#controls{padding:16px 16px 10px;border-bottom:1px solid var(--line)}
+label,legend{font-size:14px;color:var(--soft);display:block}
+input,select,button{font:inherit;color:inherit}
+input,select{width:100%;height:44px;border:1px solid var(--line);border-radius:6px;background:var(--bg);padding:0 10px}
+button{min-height:44px;border:1px solid var(--line);border-radius:6px;background:var(--bg);padding:0 12px;cursor:pointer}
+button:hover{background:var(--hit)}
+:focus-visible{outline:3px solid var(--link);outline-offset:1px}
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+#dateRow{display:grid;grid-template-columns:44px minmax(0,1fr) 44px auto;gap:6px;margin-bottom:8px}
+#dateRow button{padding:0 10px}
+details>summary{cursor:pointer;min-height:44px;display:flex;align-items:center;font-weight:600}
+summary::before{content:"+";width:20px;font-weight:800}details[open]>summary::before{content:"\2212"}
+#filters{margin-top:4px}#filters .two{padding-bottom:6px}
+#counts{display:flex;flex-wrap:wrap;gap:4px 14px;padding:10px 16px;border-bottom:1px solid var(--line);font-size:15px}
+#counts b{font-size:19px;font-weight:800}
+.open{color:var(--open)}.closed{color:var(--closed)}.check{color:var(--check)}.none{color:var(--none)}
+.dot{display:inline-block;width:13px;height:13px;border-radius:50%;border:3px solid currentColor;vertical-align:-1px;flex:none}
+.dot.open{background:currentColor}.dot.check{background:linear-gradient(90deg,currentColor 50%,transparent 50%)}.dot.none{width:9px;height:9px;background:currentColor;border:0;margin:2px}
+#scroll{overflow-y:auto;flex:1;overscroll-behavior:contain}
+#list{list-style:none;margin:0;padding:0}
+#list button{display:grid;grid-template-columns:18px minmax(0,1fr);gap:0 8px;width:100%;text-align:start;border:0;border-bottom:1px solid var(--line);border-radius:0;padding:9px 16px}
+#list .dot{margin-top:4px}#list b{font-weight:600}#list small{display:block;font-size:14px;color:var(--soft)}
+#zone{padding:0 16px 32px}
+#zone h2{font-size:26px;line-height:1.12;font-weight:800;margin:6px 0 4px}
+#zone h3{font-size:17px;font-weight:800;margin:22px 0 6px}
+#zone p{margin:0 0 8px;overflow-wrap:anywhere}
+.state{font-size:19px;font-weight:800;margin:12px 0 2px!important}
+.soft{color:var(--soft);font-size:15px}
+dl{margin:0;display:grid;grid-template-columns:112px minmax(0,1fr);gap:7px 10px;font-size:15px}dt{color:var(--soft)}dd{margin:0;overflow-wrap:anywhere}
+.sp{padding:9px 0;border-top:1px solid var(--line);font-size:15px}.sp.me{background:var(--hit);margin-inline:-16px;padding-inline:16px}
+.sp b{font-weight:600}
+.year{position:relative;height:12px;margin:5px 0 4px;background:var(--line);border-radius:2px;overflow:hidden}
+.year i{position:absolute;top:0;bottom:0;background:var(--open)}.year u{position:absolute;top:0;bottom:0;width:3px;margin-left:-1px;background:var(--ink);outline:1px solid var(--bg)}
+.months{display:grid;grid-template-columns:repeat(12,1fr);font-size:13px;color:var(--soft)}
+table{border-collapse:collapse;width:100%;font-size:15px}td,th{text-align:start;vertical-align:top;padding:6px 8px 6px 0;border-top:1px solid var(--line)}th{font-weight:600;color:var(--soft);font-size:14px}td.n,th.n{text-align:end;white-space:nowrap}
+a{color:var(--link);text-underline-offset:3px}
+.links{display:flex;flex-wrap:wrap;gap:0 18px}.links a{min-height:44px;display:inline-flex;align-items:center}
+.warn{border:1px solid var(--check);border-radius:6px;padding:10px 12px;margin-top:14px;font-size:15px}.warn p:last-child{margin:0}
+#map.hit{cursor:pointer}.head{padding:14px 16px 6px;font-weight:800;border-bottom:1px solid var(--line)}.zl{display:block;width:100%;text-align:start;margin-bottom:6px;padding:8px 12px}
+#back{margin:12px 0 4px}
+#note{padding:14px 16px 28px;font-size:14px;color:var(--soft)}
+#load{position:absolute;inset:auto 12px 40px auto;z-index:3;background:var(--bg);padding:6px 12px;border-radius:6px;font-size:14px}
+#grip{display:none}
+.lab{white-space:nowrap;pointer-events:none;font-size:13px;line-height:1;color:var(--ink);text-shadow:0 0 3px var(--halo),0 0 3px var(--halo),0 0 3px var(--halo),0 0 4px var(--halo);--halo:light-dark(#fff,#0a161d)}
+.lab span{position:absolute;transform:translate(-50%,-50%)}.lab .city{font-size:16px;font-weight:800}.lab .town{font-weight:600}.lab .riv{font-style:italic;color:light-dark(#1f6480,#8cc3d8)}.lab .hamlet{color:var(--soft)}
+.langs{display:flex;background:var(--bg);overflow:hidden}.langs button{border:0;border-radius:0;font-size:14px;font-weight:600;min-width:44px;padding:0 8px}.langs button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+#unofficial{margin:0;padding:8px 16px;font-size:14px;border-bottom:1px solid var(--line)}#unofficial a{white-space:nowrap}#note h2{font-size:16px;color:var(--ink);margin:18px 0 6px}
+.leaflet-container a{color:var(--link)}.leaflet-bar a{width:44px!important;height:44px!important;line-height:44px!important;background:var(--bg)!important;color:var(--ink)!important;border-color:var(--line)!important}
+.leaflet-container .leaflet-control-attribution{background:var(--bg);color:var(--soft);font-size:13px}
+.leaflet-tooltip{background:var(--bg);color:var(--ink);border-color:var(--line);font-size:14px;box-shadow:none}.leaflet-tooltip::before{display:none}
+.leaflet-control-scale-line{background:var(--bg);color:var(--ink);border-color:var(--ink);text-shadow:none;font-size:13px}
+@media(max-width:760px){
+ #app{display:block;position:relative}
+ #map{position:absolute;inset:0 0 calc(36% - 12px) 0;height:auto}#panel.low+#map{bottom:44px}.leaflet-bottom{margin-bottom:12px}
+ #panel{position:absolute;inset:auto 0 0 0;height:36%;border:0;border-top:1px solid var(--line);border-radius:12px 12px 0 0;transition:height .2s}
+ #panel.full{height:88%}#panel.low{height:56px;overflow:hidden}
+ #grip{display:flex;gap:8px;align-items:center;justify-content:space-between;padding:6px 8px 6px 14px;flex:none}
+ #grip span{font-size:15px;font-weight:600;line-height:1.2;max-height:2.4em;overflow:hidden}#grip div{flex:none}#grip button{font-size:14px;padding:0 10px}#grip div{display:flex;gap:6px}
+ #inner{overflow-y:auto;flex:1;min-height:0;display:block!important}#scroll{overflow:visible}
+ h1{display:none}#controls{padding-top:4px}
+ #load{inset:12px auto auto 60px}
+}
+#inner{display:flex;flex-direction:column;flex:1;min-height:0}
+@media(prefers-reduced-motion:reduce){#panel{transition:none}}
+[hidden]{display:none!important}
+</style></head><body>
+<div id="app">
+<section id="panel" aria-label="Fishing zones">
+ <div id="grip"><span id="gripText"></span><div><button id="less">Map only</button><button id="more">Expand</button></div></div>
+ <div id="inner">
+ <div id="controls">
+  <h1 data-t>Portugal fishing zones</h1>
+  <label for="date" data-t>Fishing on</label>
+  <div id="dateRow"><button id="prev" aria-label="Day before">&lsaquo;</button><input type="date" id="date"><button id="next" aria-label="Day after">&rsaquo;</button><button id="today" data-t>Today</button></div>
+  <div class="two"><div><label for="species" data-t>Species</label><select id="species"><option value="" data-t>Any fish</option></select></div>
+  <div><label for="q" data-t>Name, river or town</label><input id="q" type="search" autocomplete="off"></div></div>
+  <details id="filters"><summary id="filterText">More filters</summary><div class="two">
+   <div><label for="fState" data-t>Show</label><select id="fState"><option value="" data-t>All zones</option><option value="open" data-t>Open only</option><option value="oc" data-t>Open or to check</option></select></div>
+   <div><label for="fKind" data-t>Water</label><select id="fKind"><option value="" data-t>Rivers and reservoirs</option><option value="r" data-t>Rivers</option><option value="s" data-t>Reservoirs and lakes</option></select></div>
+   <div><label for="fKeep" data-t>Keeping fish</label><select id="fKeep"><option value="" data-t>Any rule</option><option value="cr" data-t>Catch and release only</option><option value="keep" data-t>Some keeping allowed</option></select></div>
+   <div><label for="fDist" data-t>District</label><select id="fDist"><option value="" data-t>All districts</option></select></div>
+   <div><label for="fFree" data-t>Outside concessions</label><select id="fFree"><option value="" data-t>Show rivers and reservoirs</option><option value="no" data-t>Hide them</option></select></div>
+   <button id="reset" style="grid-column:1/-1" data-t>Clear filters</button></div></details>
+ </div>
+ <div id="counts" aria-live="polite"></div>
+ <div id="scroll"><div id="zone" hidden></div><div id="listWrap"><p id="unofficial"><span data-t>Unofficial map. Check the ICNF notice before you fish.</span> <a href="#disclaimer" id="moreInfo" data-t>More</a></p><ul id="list"></ul>
+ <div id="note"><p data-t>Dots and thick lines are the 244 zones that need a special licence: 209 recreational fishing zones (ZPL), 25 older concessions (CPD) and 10 state reserved zones (ZPR). Thin lines are rivers outside them, coloured by the national seasons and ICNF’s list of trout waters. Zoom in and tap any river or reservoir for its rules.</p>
+<p data-t>Dashed thin lines may be listed trout streams that could not be matched for certain. Grey lines are tidal waters, which follow maritime rules.</p>
+<h2 id="disclaimer" data-t>Disclaimer</h2>
+<p data-t>This is an unofficial, free map. It is not made, checked or approved by ICNF. The rules were read from ICNF notices with the help of AI, up to December 2026, and translated by machine. They can be wrong, incomplete or out of date.</p>
+<p data-t>Always read the linked ICNF notice and check signs on site before you fish. The official notice is what counts. You are responsible for having the right licences and following the law. The map comes with no guarantee, and its authors accept no liability for fines, losses or accidents.</p>
+<p data-t>Seasons for later years repeat the latest notice, and some start on a movable date such as the first Saturday of March.</p>
+<h2 data-t>Data and licence</h2>
+<p data-t>The data is free to reuse under the Open Database License (ODbL). Sources: ICNF, OpenStreetMap contributors and Overture Maps.</p>
+<p><a href="licences/sources.html" data-t>Sources and licences in full</a></p></div></div></div>
+ </div>
+</section>
+<div id="map" role="application" aria-label="Map of fishing zones"></div>
+<div id="load" role="status">Loading map…</div>
+</div>
+<script src="leaflet.js"></script>
+<script src="ui.js"></script>
+<script src="rules.js"></script>
+<script src="app.js"></script>
+</body></html>

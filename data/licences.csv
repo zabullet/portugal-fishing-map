@@ -1,0 +1,784 @@
+﻿zone_id,zone_name,licence_type,who,price_eur,period,daily_quota
+ZPL-191/2025,Rio Urtigosa,A,URTIARDA members,1.5,day,6
+ZPL-191/2025,Rio Urtigosa,B,Residents of Arouca concelho,2,day,4
+ZPL-191/2025,Rio Urtigosa,C,Other anglers,5,day,2
+ZPL-170/2024,Rio Caima (Albergaria da Serra),A,Freita club members,1,day,10
+ZPL-170/2024,Rio Caima (Albergaria da Serra),B,Non-member residents of Albergaria da Serra and Cabreiros,5,day,2
+ZPL-170/2024,Rio Caima (Albergaria da Serra),C,Other anglers,10,day,3
+ZPL-081/2022,Rio Inha e Ribeiro da Mota,A,"Members and residents of Canedo, Vale e Vila Maior",1.5,day,4
+ZPL-081/2022,Rio Inha e Ribeiro da Mota,B,Other residents of Santa Maria da Feira,2,day,2
+ZPL-081/2022,Rio Inha e Ribeiro da Mota,C,"Other anglers, national or non-resident",4.99,day,2
+ZPL-081/2022,Rio Inha e Ribeiro da Mota,D,Federated anglers,0.2,day,2
+ZPL-006/2018,Rio Vouga (Albufeira de Ribeiradio),A,Biosfera members,1,day,6
+ZPL-006/2018,Rio Vouga (Albufeira de Ribeiradio),B,Non-member residents of Oliveira de Frades and Sever do Vouga,2,day,2
+ZPL-006/2018,Rio Vouga (Albufeira de Ribeiradio),C,Other anglers,5,day,2
+ZPL-066/2021,Rio Caima 1,A,Terras de Cambra club members,2,day,12
+ZPL-066/2021,Rio Caima 1,B,Other anglers,5,day,4
+ZPL-057/2021,Rio Caima 2 (Albufeira Eng. Duarte Pacheco),A,Terras de Cambra club members,2,day,22
+ZPL-057/2021,Rio Caima 2 (Albufeira Eng. Duarte Pacheco),B,Other anglers,5,day,8
+ZPL-067/2021,Rio Caima 3,A,Terras de Cambra club members,2,day,32
+ZPL-067/2021,Rio Caima 3,B,Other anglers,5,day,16
+ZPL-059/2021,Rio Teixeira,A,San Joane club members,0.5,day,45
+ZPL-059/2021,Rio Teixeira,B,Non-members,5,day,15
+ZPL-022/2019,Albufeira de Monte Palhas,A,Association members and under-16s,0.5,day,5
+ZPL-022/2019,Albufeira de Monte Palhas,B,Residents of Aljustrel concelho,2,day,2
+ZPL-022/2019,Albufeira de Monte Palhas,C,Non-residents of Aljustrel,3.5,day,1
+ZPL-099/2022,Albufeira da Herdade dos Grous,A,Club members,2.5,day,2
+ZPL-099/2022,Albufeira da Herdade dos Grous,B,Other residents of Beja concelho,4.99,day,1
+ZPL-099/2022,Albufeira da Herdade dos Grous,C,Other anglers,9.99,day,1
+ZPL-153/2024,Albufeira da Mingorra,A,Residents of Beja concelho,9.99,day,3
+ZPL-153/2024,Albufeira da Mingorra,B,Other anglers,19.99,day,3
+ZPL-152/2024,Albufeira do Vilar,A,Residents of Beja concelho (50% quota),9.99,day,
+ZPL-152/2024,Albufeira do Vilar,B,Other anglers (50% quota),19.99,day,
+ZPL-146/2024,Albufeira da Matosa,A,Residents of Beja concelho,9.99,day,4
+ZPL-146/2024,Albufeira da Matosa,B,Other anglers,19.99,day,4
+ZPL-198/2026,Albufeira da Quinta I,A,Residents of Beja concelho,9.99,day,3
+ZPL-198/2026,Albufeira da Quinta I,B,Other anglers,19.99,day,3
+ZPL-199/2026,Albufeira da Quinta II,A,Residents of Beja concelho,9.99,day,1
+ZPL-199/2026,Albufeira da Quinta II,B,Other anglers,19.99,day,1
+ZPL-045/2021,Albufeira do Ferragudo I,A,Association members (50% quota),2.5,day,
+ZPL-045/2021,Albufeira do Ferragudo I,B,Other residents of Castro Verde (25% quota),3.5,day,
+ZPL-045/2021,Albufeira do Ferragudo I,C,Other anglers (25% quota),4.99,day,
+ZPL-047/2021,Albufeira do Ferragudo II,A,Members of the club (50% of licences),2.5,day,
+ZPL-047/2021,Albufeira do Ferragudo II,B,Castro Verde residents (25%),3.5,day,
+ZPL-047/2021,Albufeira do Ferragudo II,C,Other anglers (25%),4.99,day,
+ZPL-216/2026,Albufeira do Chaparral,A,Members of APLAUDETROFÉU,1,day,
+ZPL-216/2026,Albufeira do Chaparral,B,Non-member residents of Entradas and S. Marcos da Ataboeira,5,day,
+ZPL-216/2026,Albufeira do Chaparral,C,Other anglers,10,day,
+ZPL-119/2022,Albufeira da Cerca do Moinho,A,Members of the club (50%),2.5,day,
+ZPL-119/2022,Albufeira da Cerca do Moinho,B,Ferreira do Alentejo residents (25%),4.99,day,
+ZPL-119/2022,Albufeira da Cerca do Moinho,C,Other anglers (25%),9.99,day,
+ZPL-120/2022,Albufeira do Brunhal,A,Members of the club (50%),2.5,day,
+ZPL-120/2022,Albufeira do Brunhal,B,Ferreira do Alentejo residents (25%),4.99,day,
+ZPL-120/2022,Albufeira do Brunhal,C,Other anglers (25%),9.99,day,
+ZPL-137/2023,Albufeira do Rio Seco,A,Ferreira do Alentejo residents (50%),9.99,day,
+ZPL-137/2023,Albufeira do Rio Seco,B,Other anglers (50%),19.99,day,
+ZPL-122/2022,Albufeira da Vinha,A,Mértola residents (50%),10,day,
+ZPL-122/2022,Albufeira da Vinha,B,Other anglers (50%),15,day,
+ZPL-121/2022,Albufeira de Vale de Lamas,A,Mértola residents (50%),10,day,
+ZPL-121/2022,Albufeira de Vale de Lamas,B,Other anglers (50%),15,day,
+ZPL-132/2023,Albufeira da Herdade dos Arrochais,resident,Moura residents (2 licences a day; 5 during competitions),2,day,
+ZPL-132/2023,Albufeira da Herdade dos Arrochais,non-resident,Other anglers (4 a day; 15 during competitions),5,day,
+ZPL-134/2023,Albufeira da Cabrita,A,Members of the club (50%),2.5,day,
+ZPL-134/2023,Albufeira da Cabrita,B,Vidigueira residents (25%),4.99,day,
+ZPL-134/2023,Albufeira da Cabrita,C,Other anglers (25%),9.99,day,
+ZPL-201/2026,Rio Paiva,A,Members of Clube de Caça e Pesca de Mões,0.2,day,60
+ZPL-201/2026,Rio Paiva,B,Non-member residents of Mões and Moledo,3,day,30
+ZPL-201/2026,Rio Paiva,C,Other anglers,5,day,10
+ZPL-169/2024,Rio Paiva,A,Members of PEPES,0.5,day,20
+ZPL-169/2024,Rio Paiva,B,Other anglers,5,day,10
+ZPL-014/2019,Rio Paiva,A,Members of GDR Folgosa,0.05,day,12
+ZPL-014/2019,Rio Paiva,B,Other anglers,15,day,4
+ZPL-075/2022,Rio Paiva,A,Members of the association,1,day,45
+ZPL-075/2022,Rio Paiva,B,Other anglers,6,day,15
+ZPL-164/2024,Albufeira de Pereiras,A,Members of CACIBROA,0.5,day,20
+ZPL-164/2024,Albufeira de Pereiras,B,Non-member residents of Pinheiro parish,1,day,5
+ZPL-164/2024,Albufeira de Pereiras,C,Non-member residents of Oliveira de Frades,5,day,15
+ZPL-164/2024,Albufeira de Pereiras,D,Other anglers,7.5,day,10
+ZPL-168/2024,Albufeira da Vessada do Salgueiro,A,Members of CCPOF,2,day,15
+ZPL-168/2024,Albufeira da Vessada do Salgueiro,B,Non-members,5,day,9
+ZPL-168/2024,Albufeira da Vessada do Salgueiro,C,Catch-and-release anglers,0.75,day,6
+ZPL-025/2019,Rio Alfusqueiro,A,Members of CACIBROA,0.5,day,6
+ZPL-025/2019,Rio Alfusqueiro,B,Residents of Destriz e Reigoso,2,day,3
+ZPL-025/2019,Rio Alfusqueiro,C,Residents of other Oliveira de Frades parishes,5,day,3
+ZPL-025/2019,Rio Alfusqueiro,D,Other anglers,7.5,day,3
+ZPL-088/2022,Albufeira da Ponte Pedrinha,A,Residents of Penedono concelho,1.5,day,15
+ZPL-088/2022,Albufeira da Ponte Pedrinha,B,"All other anglers, Portuguese or foreign",5,day,15
+ZPL-089/2022,Albufeira da Dama,A,Residents of Penedono concelho,1.5,day,15
+ZPL-089/2022,Albufeira da Dama,B,"All other anglers, Portuguese or foreign",5,day,15
+ZPL-010/2019,Rio Teixeira (Manhouce),associado,Members of the association,0,day,45
+ZPL-010/2019,Rio Teixeira (Manhouce),não associado,Other anglers,20,day,15
+ZPL-197/2026,Ribeira de Tarouca,A,Members of Clube de Caçadores de Tarouca,0.5,day,25
+ZPL-197/2026,Ribeira de Tarouca,B,Non-member residents of Tarouca,2,day,15
+ZPL-197/2026,Ribeira de Tarouca,C,All other anglers,5,day,10
+ZPL-001/2018,Albufeira do Paúl,a,Members of the association,1,day,22
+ZPL-001/2018,Albufeira do Paúl,c,Non-members,10,day,3
+ZPL-172/2024,Rio Côvo,a,Members of the association,0.5,day,20
+ZPL-172/2024,Rio Côvo,b,Other anglers,5,day,10
+ZPL-058/2021,Rio Paiva (Fráguas),A,Members of Clube de Caça e Pesca Fravegas,0.3,day,30
+ZPL-058/2021,Rio Paiva (Fráguas),B,Non-member residents of Vila Nova de Paiva,2.5,day,15
+ZPL-058/2021,Rio Paiva (Fráguas),C,All other anglers,5,day,5
+ZPL-034/2020,Rio Vouga (Almargem),A,Members of Associação de Pesca da Praia Fluvial do Almargem,1,day,25
+ZPL-034/2020,Rio Vouga (Almargem),B,Non-member residents of Viseu concelho,2.5,day,50
+ZPL-034/2020,Rio Vouga (Almargem),C,All other anglers,3.5,day,25
+ZPL-104/2022,Albufeira de Meruge,A,Members of Clube de Caçadores e Pescadores de Alcofra,0.5,day,15
+ZPL-104/2022,Albufeira de Meruge,B,Residents of Alcofra and of Cambra e Carvalhal de Vermilhas parishes,2,day,20
+ZPL-104/2022,Albufeira de Meruge,C,All other anglers,5,day,15
+ZPL-046/2021,Rio Tinhela e Ribeira de Aila,A,Members of the Murça sport fishing association,0.1,day,102
+ZPL-046/2021,Rio Tinhela e Ribeira de Aila,B,Residents and natives of parishes covered by the zone,1.5,day,15
+ZPL-046/2021,Rio Tinhela e Ribeira de Aila,C,Residents of Murça and Alijó,2,day,8
+ZPL-046/2021,Rio Tinhela e Ribeira de Aila,D,Other Portuguese anglers,4,day,7
+ZPL-046/2021,Rio Tinhela e Ribeira de Aila,E,Foreign anglers,5,day,7
+ZPL-046/2021,Rio Tinhela e Ribeira de Aila,F,Low-pension retirees resident in Murça or Alijó,0.1,day,7
+ZPL-012/2019,Rio Beça (Boticas),A,Members of Associação das Breiras,0.01,day,48
+ZPL-012/2019,Rio Beça (Boticas),B,Residents of the zone parishes,1,day,16
+ZPL-012/2019,Rio Beça (Boticas),C,Other Boticas residents,2,day,8
+ZPL-012/2019,Rio Beça (Boticas),D,"Non-resident, non-member anglers",5,day,8
+ZPL-082/2022,Rio Terva,A,Members of Clube de Caçadores do Terva,0.1,day,50
+ZPL-082/2022,Rio Terva,B,Natives or residents of the zone parishes,2.5,day,20
+ZPL-082/2022,Rio Terva,C,Other Boticas residents,5,day,20
+ZPL-082/2022,Rio Terva,D,All other anglers,7.5,day,10
+ZPL-156/2024,Rio Tâmega (Chaves),A,Members of Clube Flaviense,0.1,day,
+ZPL-156/2024,Rio Tâmega (Chaves),B,Residents of Chaves concelho,2,day,
+ZPL-156/2024,Rio Tâmega (Chaves),C,Federation-registered anglers,2,day,
+ZPL-156/2024,Rio Tâmega (Chaves),D,Other Portuguese anglers,3,day,
+ZPL-156/2024,Rio Tâmega (Chaves),E,Non-resident anglers,3,day,
+ZPL-031/2020,Rio Mente,A,"Residents of the listed parishes, with kill (stretches 1 and 5)",1,day,
+ZPL-031/2020,Rio Mente,B,"Residents of the listed parishes, catch and release (stretches 2 and 4)",0.5,day,
+ZPL-031/2020,Rio Mente,C,"Other residents of Chaves, Valpaços, Vinhais, with kill",2,day,
+ZPL-031/2020,Rio Mente,D,"Other residents of the three concelhos, catch and release",0.5,day,
+ZPL-031/2020,Rio Mente,E,"All other anglers, with kill",4,day,
+ZPL-031/2020,Rio Mente,F,"All other anglers, catch and release",1,day,
+ZPL-031/2020,Rio Mente,G,Collective licence for competitions (catch and release),100,day,
+ZPL-011/2019,Rio Beça (Cervos),A,Members of Associação de Caçadores do Leiranco,0.5,day,25
+ZPL-011/2019,Rio Beça (Cervos),B,Residents of Cervos parish,1,day,10
+ZPL-011/2019,Rio Beça (Cervos),C,Other Montalegre residents,2,day,15
+ZPL-011/2019,Rio Beça (Cervos),D,"Non-resident, non-member anglers",5,day,10
+ZPL-016/2019,Rio Cávado (Montalegre),A,Natives or residents of Montalegre concelho,2.5,day,25
+ZPL-016/2019,Rio Cávado (Montalegre),B,"All other anglers, Portuguese or foreign",5,day,25
+ZPL-078/2022,Rio Cerdeira,A,Club members or residents of Pitões das Júnias and Tourém,1,day,20
+ZPL-078/2022,Rio Cerdeira,B,Residents of Montalegre concelho,2,day,10
+ZPL-078/2022,Rio Cerdeira,C,Other anglers (national and non-resident),4,day,10
+ZPL-077/2022,Albufeira de Salas,A,Club members or residents of Pitões das Júnias and Tourém,1,day,20
+ZPL-077/2022,Albufeira de Salas,B,Residents of Montalegre concelho,2,day,10
+ZPL-077/2022,Albufeira de Salas,C,Other anglers (national and non-resident),4,day,10
+ZPL-136/2023,Albufeira de Paradela,A,"Club members and residents of Outeiro and UF Paradela, Contim e Fiães",1,day,60
+ZPL-136/2023,Albufeira de Paradela,B,Residents of Montalegre concelho,2.5,day,20
+ZPL-136/2023,Albufeira de Paradela,C,Other national anglers,4,day,20
+ZPL-136/2023,Albufeira de Paradela,D,Non-residents of Portugal,6.5,day,20
+ZPL-094/2022,Rio Beça,A,Club members,0.1,day,50
+ZPL-094/2022,Rio Beça,B,Residents of Canedo and Santa Marinha parishes,1,day,15
+ZPL-094/2022,Rio Beça,C,Residents of other Ribeira de Pena parishes,2,day,35
+ZPL-094/2022,Rio Beça,D,"All other anglers, national or foreign",5,day,50
+ZPL-072/2022,Rio Rabaçal (Valpaços - Fornos do Pinhal/Possacos),A,Club members,0.5,day,30
+ZPL-072/2022,Rio Rabaçal (Valpaços - Fornos do Pinhal/Possacos),B,Born or resident in Valpaços or Mirandela,3,day,10
+ZPL-072/2022,Rio Rabaçal (Valpaços - Fornos do Pinhal/Possacos),C,All other anglers,5,day,10
+ZPL-092/2022,Rio Rabaçal (Rio Torto),A,Club members,0.5,day,50
+ZPL-092/2022,Rio Rabaçal (Rio Torto),B,Born or resident in Valpaços or Mirandela,3,day,30
+ZPL-092/2022,Rio Rabaçal (Rio Torto),C,All other anglers,5,day,20
+ZPL-171/2024,Albufeira da Falperra,A,Club members,0.5,day,30
+ZPL-171/2024,Albufeira da Falperra,B,"Vila Pouca de Aguiar residents, non-members",3,day,10
+ZPL-171/2024,Albufeira da Falperra,C,"Anglers from outside the concelho, non-members",5,day,10
+ZPL-079/2022,Rio Corgo,A,Club members,0.1,day,40
+ZPL-079/2022,Rio Corgo,B,Residents of the two riverside parish unions,2.5,day,20
+ZPL-079/2022,Rio Corgo,C,All other anglers,5,day,20
+ZPL-142/2024,Rio Aguilhão,A,Club members,0.01,day,40
+ZPL-142/2024,Rio Aguilhão,B,Residents of Santa Marta de Penaguião and Torgueda parish,2.5,day,30
+ZPL-142/2024,Rio Aguilhão,C,Other anglers,5,day,30
+ZPL-080/2022,Rio Peneda e Rio Grande (ou da Veiga),A,Club members and Gavieira parish residents,0.5,day,8
+ZPL-080/2022,Rio Peneda e Rio Grande (ou da Veiga),B,Other Arcos de Valdevez residents,2,day,4
+ZPL-080/2022,Rio Peneda e Rio Grande (ou da Veiga),C,"Other anglers, national and foreign",4.99,day,2
+ZPL-080/2022,Rio Peneda e Rio Grande (ou da Veiga),D,Federated anglers,0.5,day,2
+ZPL-085/2022,Rio Mouro,A,"Riverside parish residents, kill permitted (stretch 2)",1,day,
+ZPL-085/2022,Rio Mouro,B,"Riverside parish residents, catch-and-release stretches",0.5,day,
+ZPL-085/2022,Rio Mouro,C,"Other Melgaço/Monção/Arcos de Valdevez residents, kill",2,day,
+ZPL-085/2022,Rio Mouro,D,"Same residents, catch-and-release",0.5,day,
+ZPL-085/2022,Rio Mouro,E,"All other anglers, kill",5,day,
+ZPL-085/2022,Rio Mouro,F,"All other anglers, catch-and-release",1,day,
+ZPL-085/2022,Rio Mouro,G,Collective licence for competitions (catch-and-release),100,day,
+ZPL-206/2026,Rio Castro Laboreiro e Corga da Varziela,A,Club members and residents/natives of Castro Laboreiro e Lamas de Mouro (50% of licences),1,day,
+ZPL-206/2026,Rio Castro Laboreiro e Corga da Varziela,B,Other Melgaço residents,3,day,
+ZPL-206/2026,Rio Castro Laboreiro e Corga da Varziela,C,Other national and foreign anglers,5.5,day,
+ZPL-206/2026,Rio Castro Laboreiro e Corga da Varziela,D,Federated anglers,5.5,day,
+ZPL-060/2021,Rio Coura,A,Residents of Paredes de Coura,2,day,
+ZPL-060/2021,Rio Coura,B,Other national and non-resident anglers,4.99,day,
+ZPL-060/2021,Rio Coura,C,Federated anglers,0.2,day,
+ZPL-205/2026,Rio Cabril (braço da Albufeira do Alto Lindoso),A,Club members and Lindoso parish residents/natives (25% of licences),1,day,
+ZPL-205/2026,Rio Cabril (braço da Albufeira do Alto Lindoso),B,Other Ponte da Barca and Arcos de Valdevez anglers (25%),2.5,day,
+ZPL-205/2026,Rio Cabril (braço da Albufeira do Alto Lindoso),C,Other national and non-resident anglers (40%),5,day,
+ZPL-205/2026,Rio Cabril (braço da Albufeira do Alto Lindoso),D,"Federated anglers (competitions; 5%), priced by residence category",,day,
+ZPL-130/2023,Rio Lima (Lindoso),A,Residents/natives of Lindoso and Soajo and club members (50%),1,day,
+ZPL-130/2023,Rio Lima (Lindoso),B,Other Ponte da Barca and Arcos de Valdevez anglers (25%),2.5,day,
+ZPL-130/2023,Rio Lima (Lindoso),C,Other national and non-resident anglers (20%),4.99,day,
+ZPL-130/2023,Rio Lima (Lindoso),D,"Federated anglers (5%), priced by residence category",,day,
+ZPL-148/2024,Albufeira de Touvedo (margem esquerda),A,Anglers from Ponte da Barca,1,day,
+ZPL-148/2024,Albufeira de Touvedo (margem esquerda),B,Other nationals and non-residents,2,day,
+ZPL-148/2024,Albufeira de Touvedo (margem esquerda),C1,Competition participants from Ponte da Barca,1,day,
+ZPL-148/2024,Albufeira de Touvedo (margem esquerda),C2,Other competition participants,2,day,
+ZPL-071/2021,Rio Estorãos e afluentes,A,"Riverside residents (Estorãos, Cabração, Moreira do Lima) and club members (4/day)",2,day,
+ZPL-071/2021,Rio Estorãos e afluentes,B,Anglers from Ponte de Lima concelho (3/day),3,day,
+ZPL-071/2021,Rio Estorãos e afluentes,C,All other anglers (3/day),5,day,
+ZPL-071/2021,Rio Estorãos e afluentes,D,Competition participants,2,day,
+ZPL-009/2019,Ribeira de Nevoínho e Ribeiro de Pombarinhos,A,Association members (40% of places),2,day,
+ZPL-009/2019,Ribeira de Nevoínho e Ribeiro de Pombarinhos,B,Anglers from Barcelos and Ponte de Lima (30%),3,day,
+ZPL-009/2019,Ribeira de Nevoínho e Ribeiro de Pombarinhos,C,Other anglers (30%),5,day,
+ZPL-182/2025,Ribeira de Veiga de Mira e Ribeira da Pedreira,A,Riverside parish residents and club members (50%),1.5,day,
+ZPL-182/2025,Ribeira de Veiga de Mira e Ribeira da Pedreira,B,Anglers from Valença concelho (30%),2,day,
+ZPL-182/2025,Ribeira de Veiga de Mira e Ribeira da Pedreira,C,Other anglers (20%),5,day,
+ZPL-182/2025,Ribeira de Veiga de Mira e Ribeira da Pedreira,D,Competitions,1.5,day,
+ZPL-181/2025,Rio Manco e afluentes,A,Friestas/Gondomil residents and club members (50%),1.5,day,
+ZPL-181/2025,Rio Manco e afluentes,B,Anglers from Valença concelho (30%),2,day,
+ZPL-181/2025,Rio Manco e afluentes,C,Other anglers (20%),5,day,
+ZPL-181/2025,Rio Manco e afluentes,D,Competitions,1.5,day,
+ZPL-186/2025,Rio Âncora,A,"Riverside parish residents, kill allowed (troço 2)",1.5,day,
+ZPL-186/2025,Rio Âncora,B,"Riverside parish residents, no-kill (troço 1)",0.5,day,
+ZPL-186/2025,Rio Âncora,C,"Other residents of Caminha/Viana do Castelo concelhos, kill allowed",3,day,
+ZPL-186/2025,Rio Âncora,D,"Other residents of Caminha/Viana do Castelo, no-kill",0.5,day,
+ZPL-186/2025,Rio Âncora,E,"All other anglers, kill allowed",5,day,
+ZPL-186/2025,Rio Âncora,F,"All other anglers, no-kill",1,day,
+ZPL-186/2025,Rio Âncora,G,Collective competition licence (no-kill),100,day,
+ZPL-220/2026,Rio Neiva,A,Club members (40%),0.5,day,
+ZPL-220/2026,Rio Neiva,B,"Residents of Castelo de Neiva, S. Romão de Neiva, Alvarães, Antas, Forjães (30%)",1.5,day,
+ZPL-220/2026,Rio Neiva,C,"Anglers from Barcelos, Esposende, Viana do Castelo (20%)",1.5,day,
+ZPL-220/2026,Rio Neiva,D,Other anglers (10%),3.5,day,
+ZPL-053/2021,Albufeira do Açude da Herdade de Alberginho,Sócios,Club members (12/day),0.5,day,
+ZPL-053/2021,Albufeira do Açude da Herdade de Alberginho,Concelho,Residents of Alcácer do Sal (6/day),3,day,
+ZPL-053/2021,Albufeira do Açude da Herdade de Alberginho,Outros,Other anglers (5/day),4,day,
+ZPL-053/2021,Albufeira do Açude da Herdade de Alberginho,Provas,All anglers on competition days,5,day,
+ZPL-185/2025,Albufeira de Venda Velha,A,Residents of Palmela concelho (25% of licences),20,day,
+ZPL-185/2025,Albufeira de Venda Velha,B,Other anglers (75%),40,day,
+ZPL-147/2024,Albufeira do 21,Residentes,Residents of Palmela (2/day),20,day,
+ZPL-147/2024,Albufeira do 21,Não residentes,Non-residents (4/day),40,day,
+ZPL-209/2026,Albufeira da Herdade dos Cadouços,Residentes,Residents of Abrantes (4/day),60,day,
+ZPL-209/2026,Albufeira da Herdade dos Cadouços,Não residentes,Non-residents (2/day),90,day,
+ZPL-043/2020,Albufeira da Barragem das Tojeiras,A,Members of Associação de Caçadores do Arneiro Grande (75%),25,day,
+ZPL-043/2020,Albufeira da Barragem das Tojeiras,B,Other anglers (25%),60,day,
+ZPL-109/2022,Albufeira da Barragem dos Gagos,16-17,Anglers aged 16-17,2,day,
+ZPL-109/2022,Albufeira da Barragem dos Gagos,Adulto,Anglers 18 and over,5,day,
+ZPL-109/2022,Albufeira da Barragem dos Gagos,Reformados,Retired anglers,2,day,
+ZPL-109/2022,Albufeira da Barragem dos Gagos,Sócios,Club members with fees paid,1.5,day,
+ZPL-109/2022,Albufeira da Barragem dos Gagos,Provas-clubes,"Competitions, Almeirim fishing clubs",1.5,day,
+ZPL-109/2022,Albufeira da Barragem dos Gagos,Provas-fora,"Competitions, bodies from outside Almeirim",2,day,
+ZPL-109/2022,Albufeira da Barragem dos Gagos,Provas-fed,"Competitions, associations and federation",1,day,
+ZPL-109/2022,Albufeira da Barragem dos Gagos,Provas-outras,"Competitions, other Almeirim bodies",1.5,day,
+ZPL-114/2022,Albufeira dos Patudos,Geral,General day licence,1.5,day,
+ZPL-114/2022,Albufeira dos Patudos,Reformados,Retired anglers,1,day,
+ZPL-114/2022,Albufeira dos Patudos,Provas,Competition participants (collective),1,day,
+ZPL-163/2024,Albufeira da Herdade da Aroeira,A,Members of Associação Green Bass Portugal (20/day),0.5,day,
+ZPL-163/2024,Albufeira da Herdade da Aroeira,B,Residents of Benavente (4/day),60,day,
+ZPL-163/2024,Albufeira da Herdade da Aroeira,C,Non-residents of Benavente (3/day),75,day,
+ZPL-194/2025,Albufeira Grande da Herdade da Areia,Sócios,Club members with fees paid (4/day),20,day,
+ZPL-194/2025,Albufeira Grande da Herdade da Areia,Outros,Other anglers (2/day),80,day,
+ZPL-194/2025,Albufeira Grande da Herdade da Areia,Provas,Competitions,100,day,
+ZPL-195/2025,Albufeira Pequena da Herdade da Areia,Sócios,"Members with fees paid, aged 16+",20,day,4
+ZPL-195/2025,Albufeira Pequena da Herdade da Areia,Outros,Other anglers,80,day,2
+ZPL-195/2025,Albufeira Pequena da Herdade da Areia,Isento,Under 16 accompanied by a parent/guardian holding a valid daily licence,0,day,
+ZPL-195/2025,Albufeira Pequena da Herdade da Areia,Competição,"Clubs/sports associations of Coruche and other entities, championships and contests (per angler)",100,day,10
+ZPL-149/2024,Albufeira do Vale de Pocilgões,A,Residents of Coruche,5,day,6
+ZPL-149/2024,Albufeira do Vale de Pocilgões,B,Other anglers,10,day,4
+ZPL-015/2019,Açude da Agolada de Baixo,A,Residents of Coruche,3,day,5
+ZPL-015/2019,Açude da Agolada de Baixo,B,Other anglers,5,day,15
+ZPL-124/2023,Albufeira do Vale da Formosa,A,Residents of Coruche,5,day,7
+ZPL-124/2023,Albufeira do Vale da Formosa,B,Non-residents,15,day,3
+ZPL-096/2022,Rio Sorraia – Pista de Pesca de Coruche,A,General daily licence (50% off for members of Coruche fishing clubs),2,day,150
+ZPL-096/2022,Rio Sorraia – Pista de Pesca de Coruche,B,Retired anglers,0.01,day,
+ZPL-096/2022,Rio Sorraia – Pista de Pesca de Coruche,C,"Collective competition licence, per angler",0.5,competition,
+ZPL-101/2022,Albufeira do Bonito,Geral,"Anglers aged 16+, members of Entroncamento fishing clubs, and competitors from outside clubs",1,day,24
+ZPL-101/2022,Albufeira do Bonito,Menores,Under 16: covered by the licence of the accompanying adult,0,day,
+ZPL-111/2022,Albufeira de Belver (braço da ribeira de Eiras),A,Residents of Mação and association members,1.5,day,65
+ZPL-111/2022,Albufeira de Belver (braço da ribeira de Eiras),B,Non-residents of Mação,3,day,35
+ZPL-219/2026,Albufeira do Carril,A,Association members,1,day,40
+ZPL-219/2026,Albufeira do Carril,B,Residents of Tomar,3,day,20
+ZPL-219/2026,Albufeira do Carril,C,Non-residents of Tomar,4,day,10
+ZPL-219/2026,Albufeira do Carril,D,"Non-motorised boat fishing, weekends only",4,day,10
+ZPL-021/2019,Rio Odres,A,Members of Clube de Caça e Pesca de Vila Meã,1.5,day,
+ZPL-021/2019,Rio Odres,B,Residents of Amarante and listed neighbouring parishes of Penafiel and Marco de Canaveses,2.5,day,
+ZPL-021/2019,Rio Odres,C,Other anglers,5,day,
+ZPL-158/2024,Rio Ave – Pista de Vila das Aves,A,Club members,0.2,day,43
+ZPL-158/2024,Rio Ave – Pista de Vila das Aves,B,"Residents of Santo Tirso and Famalicão, federated and INATEL anglers",1.5,day,
+ZPL-158/2024,Rio Ave – Pista de Vila das Aves,C,All other anglers,4,day,
+ZPL-003/2018,Rio Ferreira,A,Anglers of Campo e Sobrado and club members (60% of quota),0.05,day,24
+ZPL-003/2018,Rio Ferreira,B,Residents of Valongo (20%),0.25,day,8
+ZPL-003/2018,Rio Ferreira,C,Anglers from outside Valongo (20%),1,day,8
+ZPL-003/2018,Rio Ferreira,D,Federated/INATEL anglers in approved competitions,0.05,day,
+ZPL-093/2022,Albufeira de Vale Barqueiros,Fora,Anglers from outside Alter do Chão,2,day,6
+ZPL-093/2022,Albufeira de Vale Barqueiros,Concelho,Anglers from Alter do Chão,1,day,2
+ZPL-002/2018,Albufeira da Selada,Sócios,Association members,1,day,7
+ZPL-002/2018,Albufeira da Selada,Não sócios,Non-members,4,day,3
+ZPL-125/2022,Albufeira da Figueira Doida,Sócios,Club members,0.5,day,
+ZPL-125/2022,Albufeira da Figueira Doida,Residentes,Non-members resident in Crato,2,day,
+ZPL-125/2022,Albufeira da Figueira Doida,Não residentes,Non-members from outside Crato,5,day,
+ZPL-106/2022,Albufeira da Mesquita,Sócios,Members,5,day,2
+ZPL-106/2022,Albufeira da Mesquita,Não sócios,Non-members,10,day,1
+ZPL-105/2022,Albufeira do Vale do Ouro,Sócios,Members,5,day,2
+ZPL-105/2022,Albufeira do Vale do Ouro,Não sócios,Non-members,10,day,1
+ZPL-069/2021,Albufeira da Abodaneira,Sócios,Members (2 licences/day),5,day,2
+ZPL-069/2021,Albufeira da Abodaneira,Não sócios,Non-members (1 licence/day),10,day,1
+ZPL-027/2020,Albufeira das Nascentes,Sócios,Club members,0.5,day,
+ZPL-027/2020,Albufeira das Nascentes,Residentes,Non-member residents of the concelho,2,day,
+ZPL-027/2020,Albufeira das Nascentes,Não residentes,Non-member non-residents,5,day,
+ZPL-026/2020,Albufeira da Arreganhada,Sócios,Members,0.5,day,
+ZPL-026/2020,Albufeira da Arreganhada,Residentes,Non-member residents of the concelho,2,day,
+ZPL-026/2020,Albufeira da Arreganhada,Não residentes,Non-member non-residents,5,day,
+ZPL-024/2019,Barragem do Crasto,A,Residents of Crato or Portalegre concelho (40% of licences),10,day,
+ZPL-024/2019,Barragem do Crasto,B,Other anglers (60% of licences),20,day,
+ZPL-017/2019,Albufeira do Vale Seco,Sócios,Members (10 licences/day),1,day,10
+ZPL-017/2019,Albufeira do Vale Seco,Não sócios,Non-members (5 licences/day),3,day,5
+ZPL-144/2024,Albufeira das Casas Velhas,Sócios,Members (2 licences/day),2,day,2
+ZPL-144/2024,Albufeira das Casas Velhas,Não sócios,Non-members (8 licences/day),3,day,8
+ZPL-035/2020,Lago de Alfarófia,Fora,Anglers from outside Elvas concelho (6 licences/day),30,day,6
+ZPL-035/2020,Lago de Alfarófia,Elvas,Elvas concelho residents (2 licences/day),15,day,2
+ZPL-174/2024,Albufeira de Palma,Única,"All anglers (max 10/day, 3 reserved for Fronteira residents)",5,day,10
+ZPL-112/2022,Albufeira da Cristalina,Única,All anglers (10 licences/day),5,day,10
+ZPL-005/2018,Albufeira da Ribeira de Vide,Sócios,Members (22 licences/day),2,day,22
+ZPL-005/2018,Albufeira da Ribeira de Vide,Não sócios,Non-members (8 licences/day),10,day,8
+ZPL-221/2026,Albufeira das Santinhas,Sócios,Club members (5 licences/day),1,day,5
+ZPL-221/2026,Albufeira das Santinhas,Não sócios,Non-members (5 licences/day),20,day,5
+ZPL-192/2025,Albufeira da Carreteira,Sócios,Members (4 licences/day),3,day,4
+ZPL-192/2025,Albufeira da Carreteira,Não sócios,Non-members (2 licences/day),5,day,2
+ZPL-189/2025,Albufeira de Isabel Dias,Sócios,Club members (5 licences/day),1,day,5
+ZPL-189/2025,Albufeira de Isabel Dias,Não sócios,Non-members (5 licences/day),20,day,5
+ZPL-176/2025,Barragem da Herdade dos Esquerdos,A,Club members (6 licences/day),5,day,6
+ZPL-176/2025,Barragem da Herdade dos Esquerdos,B,Non-members (4 licences/day),20,day,4
+ZPL-154/2024,Albufeira da Marmanja,Residentes,Monforte concelho residents,2,day,
+ZPL-154/2024,Albufeira da Marmanja,Não residentes,Non-residents of Monforte,5,day,
+ZPL-154/2024,Albufeira da Marmanja,Sócios,Clube de Pesca de Veiros members,1,day,
+ZPL-038/2020,Albufeira do Ribeiro das Vinhas,Sócios,Members (4 licences/day),2,day,4
+ZPL-038/2020,Albufeira do Ribeiro das Vinhas,Não sócios,Non-members (2 licences/day),3,day,2
+ZPL-145/2024,Albufeira de Entre-Ribeiras,A,APCF members,10,day,
+ZPL-145/2024,Albufeira de Entre-Ribeiras,B,Non-members,40,day,
+ZPL-118/2022,Albufeira do Vale Penedo,A,Club members,2,day,8
+ZPL-118/2022,Albufeira do Vale Penedo,B,Non-members resident in Ponte de Sor,4,day,
+ZPL-118/2022,Albufeira do Vale Penedo,C,Non-members from elsewhere,8,day,
+ZPL-207/2026,Albufeira da Madalena,A,Anglers from Santo Amaro parish,2,day,4
+ZPL-207/2026,Albufeira da Madalena,B,Anglers from Sousel municipality,2,day,4
+ZPL-207/2026,Albufeira da Madalena,C,Other anglers,5,day,2
+ZPL-200/2026,Albufeira da Herdade da Turca e Santa Maria,A,Association members,5,day,6
+ZPL-200/2026,Albufeira da Herdade da Turca e Santa Maria,B,Non-members,20,day,4
+ZPL-083/2022,Albufeira da Revenduda,A,All anglers,5,day,20
+ZPL-039/2020,Ribeira de Alge,A,Under 16,0,day,
+ZPL-039/2020,Ribeira de Alge,B,16+ resident in Figueiró dos Vinhos or Espinhal parish,1.5,day,
+ZPL-039/2020,Ribeira de Alge,C,16+ non-residents,2,day,
+ZPL-039/2020,Ribeira de Alge,D,"Low-income pensioners, resident",1,day,
+ZPL-039/2020,Ribeira de Alge,E,Foreign anglers,4.99,day,
+ZPL-139/2023,Albufeira do Rio Arnóia (A-dos-Negros),A,Association members,1,day,20
+ZPL-139/2023,Albufeira do Rio Arnóia (A-dos-Negros),B,Residents of Óbidos municipality,2,day,10
+ZPL-139/2023,Albufeira do Rio Arnóia (A-dos-Negros),C,Other anglers (5 EUR for everyone on competition days),4,day,10
+ZPL-062/2021,Albufeira do Rio Arnóia (margem direita),A,Association members,1,day,20
+ZPL-062/2021,Albufeira do Rio Arnóia (margem direita),B,Residents of Óbidos municipality,2,day,10
+ZPL-062/2021,Albufeira do Rio Arnóia (margem direita),C,Other anglers (5 EUR for everyone on competition days),4,day,10
+ZPL-061/2021,Albufeira do Rio Arnóia (margem esquerda),A,Association members,1,day,20
+ZPL-061/2021,Albufeira do Rio Arnóia (margem esquerda),B,Residents of Óbidos municipality,2,day,10
+ZPL-061/2021,Albufeira do Rio Arnóia (margem esquerda),C,Other anglers (5 EUR for everyone on competition days),4,day,10
+ZPL-165/2024,Albufeira da Fumadinha,A,Club members,1.5,day,10
+ZPL-165/2024,Albufeira da Fumadinha,B,Non-members resident in Aguiar da Beira,2,day,10
+ZPL-165/2024,Albufeira da Fumadinha,C,Other anglers,5,day,20
+ZPL-055/2021,Rio Côa,A,Club members,0.01,day,51
+ZPL-055/2021,Rio Côa,B,Over-16s resident in Almeida,2,day,7
+ZPL-055/2021,Rio Côa,C,Other anglers,5,day,12
+ZPL-203/2026,Rio Mondego (Ratoeira),A,Association members,1,day,20
+ZPL-203/2026,Rio Mondego (Ratoeira),B,Residents of the municipality,1,day,15
+ZPL-203/2026,Rio Mondego (Ratoeira),C,Other anglers,5,day,5
+ZPL-203/2026,Rio Mondego (Ratoeira),E,Collective/group,1,day,40
+ZPL-018/2019,Rio Mondego (Fornos de Algodres),A,Members and firefighters of the association,1,day,20
+ZPL-018/2019,Rio Mondego (Fornos de Algodres),B,Members of Fornos de Algodres and Carriçal hunting and fishing clubs,1,day,20
+ZPL-018/2019,Rio Mondego (Fornos de Algodres),C,"Residents of Fornos de Algodres, Celorico da Beira, Gouveia",2,day,20
+ZPL-018/2019,Rio Mondego (Fornos de Algodres),D,National anglers,3,day,30
+ZPL-018/2019,Rio Mondego (Fornos de Algodres),E,Foreign anglers,5,day,40
+ZPL-018/2019,Rio Mondego (Fornos de Algodres),F,Under-16s with an adult,1,day,20
+ZPL-193/2025,Rio Torto,A,Association members,1,day,48
+ZPL-193/2025,Rio Torto,B,Other anglers,10,day,17
+ZPL-184/2025,Rio Mondego (Folgosinho),A,"Members (printed as '0,05 Cêntimos')",0.05,day,12
+ZPL-184/2025,Rio Mondego (Folgosinho),B,Residents of the concession municipalities,10,day,6
+ZPL-184/2025,Rio Mondego (Folgosinho),C,Other anglers,17.5,day,2
+ZPL-041/2020,Rio Mondego (Quinta da Ponte),A,Club members and Aldeia Viçosa residents,1,day,20
+ZPL-041/2020,Rio Mondego (Quinta da Ponte),B,Residents of Guarda municipality,2,day,4
+ZPL-041/2020,Rio Mondego (Quinta da Ponte),C,Other national anglers,2.5,day,4
+ZPL-041/2020,Rio Mondego (Quinta da Ponte),D,Foreign anglers,5,day,2
+ZPL-044/2020,Albufeira do Caldeirão,A,Club members (50/day available),0.05,,
+ZPL-044/2020,Albufeira do Caldeirão,B,Non-members (30/day available),5,,
+ZPL-023/2019,Rio Zêzere (Manteigas),A,Club members (20/day available),3,day,
+ZPL-023/2019,Rio Zêzere (Manteigas),B,Residents of Manteigas concelho (2/day available),7,day,
+ZPL-023/2019,Rio Zêzere (Manteigas),C,Other anglers (4/day available),12,day,
+ZPL-217/2026,Albufeira de Bouça Cova,A,Members,2,day,
+ZPL-217/2026,Albufeira de Bouça Cova,B,Residents of Pinhel concelho,3,day,
+ZPL-217/2026,Albufeira de Bouça Cova,C,Residents of Guarda district,4,day,
+ZPL-217/2026,Albufeira de Bouça Cova,D,National anglers,5,day,
+ZPL-217/2026,Albufeira de Bouça Cova,E,Non-residents,6,day,
+ZPL-217/2026,Albufeira de Bouça Cova,F,Carpfishing,6,day,
+ZPL-217/2026,Albufeira de Bouça Cova,G,Group (competitions or gatherings),100,day,
+ZPL-138/2023,Albufeira de Vascoveiro,A,Residents of Pinhel concelho (40/day available),1,day,
+ZPL-138/2023,Albufeira de Vascoveiro,B,Residents of Guarda district (20/day available),5,day,
+ZPL-138/2023,Albufeira de Vascoveiro,C,Other anglers (20/day available),10,day,
+ZPL-151/2024,Rio Côa (Quadrazais),A,Club members (20/day available),1,day,
+ZPL-151/2024,Rio Côa (Quadrazais),B,Residents of Sabugal concelho (20/day available),2.9,day,
+ZPL-151/2024,Rio Côa (Quadrazais),C,Other anglers (20/day available),5,day,
+ZPL-110/2022,Albufeira de Alfaiates,A,Club members (45/day available),0.02,day,
+ZPL-110/2022,Albufeira de Alfaiates,B,Residents of Sabugal concelho (35/day available),2.5,day,
+ZPL-110/2022,Albufeira de Alfaiates,C,Other anglers (20/day available),5,day,
+ZPL-127/2023,Rio Alva (Sabugueiro - Senhora do Desterro),A,Club members only (30/day available),1,day,
+ZPL-127/2023,Rio Alva (Sabugueiro - Senhora do Desterro),B,Non-members (20/day available),15,day,
+ZPL-131/2023,Albufeira da Teja,A,"Trancoso concelho, Prova e Casteição parish, and federated anglers (80/day available)",1,day,
+ZPL-131/2023,Albufeira da Teja,B,Guarda district (35/day available),3,day,
+ZPL-131/2023,Albufeira da Teja,C,Other national anglers (35/day available),4,day,
+ZPL-131/2023,Albufeira da Teja,D,Foreign anglers (10/day available),5,day,
+ZPL-196/2025,Ribeira de Tera,A,Club members born or living in Arraiolos concelho (20/day),1,day,
+ZPL-196/2025,Ribeira de Tera,B,Non-residents of the concelho (10/day),3.5,day,
+ZPL-155/2024,Albufeira de São Castor,A,Club members born or living in Arraiolos concelho (30/day),1,day,
+ZPL-155/2024,Albufeira de São Castor,B,Non-residents of the concelho (20/day),3.5,day,
+ZPL-070/2021,Albufeira da Herdade da Calada,A,Members of Boia Sonora (2/day reserved),10,day,
+ZPL-070/2021,Albufeira da Herdade da Calada,B,Non-members (max 2/day; 4 licences/day in total),15,day,
+ZPL-091/2022,Albufeira da Balanqueira de Baixo,A,Association members (2/day),0.5,day,
+ZPL-091/2022,Albufeira da Balanqueira de Baixo,B,Residents of Arraiolos concelho (1/day),2,day,
+ZPL-091/2022,Albufeira da Balanqueira de Baixo,C,Non-residents (1/day),3.5,day,
+ZPL-113/2022,Albufeira da Oleirita,A,Club members (20/day),0.5,day,
+ZPL-113/2022,Albufeira da Oleirita,B,Non-members (8/day),5,day,
+ZPL-036/2020,Albufeira do Pinheiro,A,Members (4/day; up to 20 in competitions),2,day,
+ZPL-036/2020,Albufeira do Pinheiro,B,Non-members (2/day; up to 5 in competitions),4,day,
+ZPL-065/2021,Albufeira do Marnel,A,Club members (18/day),0.5,day,
+ZPL-065/2021,Albufeira do Marnel,B,"Non-members, black bass only (7/day)",5,day,
+ZPL-065/2021,Albufeira do Marnel,C,"Non-members, carp only (30/day)",2,day,
+ZPL-084/2022,Albufeira de Nossa Senhora da Tourega,A,Over-65s and members of parish hunting/fishing clubs (30/day),30,day,
+ZPL-084/2022,Albufeira de Nossa Senhora da Tourega,B,Residents of Évora concelho (7/day),30,day,
+ZPL-084/2022,Albufeira de Nossa Senhora da Tourega,C,Non-residents (3/day),30,day,
+ZPL-084/2022,Albufeira de Nossa Senhora da Tourega,Competition,Up to 12 licences 10 EUR each; from 12 licences 5 EUR,10,day,
+ZPL-208/2026,Albufeira da Herdade da Repoula,A,Members of CCPHR,2,day,10
+ZPL-208/2026,Albufeira da Herdade da Repoula,B,Non-members,5,day,5
+ZPL-178/2025,Albufeira de Fonte Portas-Barrocal,A,Members of Associação de Caçadores de Casa Branca,1,day,5
+ZPL-178/2025,Albufeira de Fonte Portas-Barrocal,B,Other anglers (price table says non-residents of the concelho),5,day,5
+ZPL-116/2022,Albufeira da Defesa,A,Members of Clube de Pesca da Defesa,2,day,15
+ZPL-116/2022,Albufeira da Defesa,B,Non-members,5,day,5
+ZPL-100/2022,Albufeira da Herdade do Sobral dos Ricos,A,Residents of Montemor-o-Novo,5,day,2
+ZPL-100/2022,Albufeira da Herdade do Sobral dos Ricos,B,Non-residents,50,day,2
+ZPL-095/2022,Albufeira do Pinheiro,A,Members of the club,1,day,20
+ZPL-095/2022,Albufeira do Pinheiro,B,Residents of Montemor-o-Novo,5,day,10
+ZPL-095/2022,Albufeira do Pinheiro,C,Other anglers,10,day,10
+ZPL-095/2022,Albufeira do Pinheiro,Competition,All anglers on competition days,15,day,
+ZPL-141/2023,Ribeira da Raia,A,General daily: born/resident in Mora,0.5,day,
+ZPL-141/2023,Ribeira da Raia,A,General daily: other anglers,1,day,
+ZPL-141/2023,Ribeira da Raia,B,Retired anglers (price follows residence),,day,
+ZPL-141/2023,Ribeira da Raia,C,Competition participants (group licence),,competition days,
+ZPL-115/2022,Albufeira das Águias,A,Members of the association,0.5,day,5
+ZPL-115/2022,Albufeira das Águias,B,Retired anglers and residents of Mora,2.5,day,3
+ZPL-115/2022,Albufeira das Águias,C,Non-residents of Mora,5,day,2
+ZPL-140/2023,Ribeira da Tera,A,Members of the concession holder,5,day,5
+ZPL-140/2023,Ribeira da Tera,B,Non-members,15,day,5
+ZPL-140/2023,Ribeira da Tera,C,Residents of Mora and Arraiolos,15,day,4
+ZPL-160/2024,Albufeira da Herdade do Esporão,A,Residents of Reguengos de Monsaraz,2.5,day,5
+ZPL-160/2024,Albufeira da Herdade do Esporão,B,Non-residents,5,day,5
+ZPL-159/2024,Albufeira da Herdade do Esporão (parte norte),A,Residents of Reguengos de Monsaraz,2.5,day,5
+ZPL-159/2024,Albufeira da Herdade do Esporão (parte norte),B,Non-residents,5,day,5
+ZPL-107/2022,Albufeira do Barranco do Montinho,A,Residents of Vendas Novas,5,day,3
+ZPL-107/2022,Albufeira do Barranco do Montinho,B,Non-residents,15,day,2
+ZPL-128/2023,Albufeira da Burquilheira,A,Residents of Viana do Alentejo,2,day,5
+ZPL-128/2023,Albufeira da Burquilheira,B,Non-residents,3.5,day,3
+ZPL-212/2026,Rio Ceira (1),A,Residents of Góis,2,day,9
+ZPL-212/2026,Rio Ceira (1),B,Other anglers,5,day,9
+ZPL-211/2026,Ribeira de Sinhel,A,Residents of Góis,2,day,15
+ZPL-211/2026,Ribeira de Sinhel,B,Other anglers,5,day,15
+ZPL-213/2026,Rio Ceira (2),A,Residents of Góis and Arganil (price table mentions only Góis),2,day,15
+ZPL-213/2026,Rio Ceira (2),B,Other anglers,5,day,15
+ZPL-019/2019,Rio Arunca,A,Association members (quota of 100 shared with B),0.5,day,100
+ZPL-019/2019,Rio Arunca,B,Members in the fishing section (free),0,day,100
+ZPL-019/2019,Rio Arunca,C,Accredited fishing bodies and local cultural/sports associations,0.5,day,20
+ZPL-019/2019,Rio Arunca,D,Non-members resident in Soure or Montemor-o-Velho,1,day,20
+ZPL-019/2019,Rio Arunca,E,Non-residents of those concelhos,2,day,10
+ZPL-073/2022,Rio Alva (Penalva de Alva),A,Guests of Be Alva agrotourism,1,day,30
+ZPL-073/2022,Rio Alva (Penalva de Alva),B,Anglers from Penalva de Alva e São Sebastião da Feira parish union,2,day,10
+ZPL-073/2022,Rio Alva (Penalva de Alva),C,Other anglers,3.5,day,10
+ZPL-076/2022,Rio Mondego e afluentes (Penacova),Salmonids A,Members of Penacova clubs who are federated anglers,0.2,day,
+ZPL-076/2022,Rio Mondego e afluentes (Penacova),Salmonids B,Residents of Penacova concelho,2,day,
+ZPL-076/2022,Rio Mondego e afluentes (Penacova),Salmonids C,Other anglers,5,day,
+ZPL-076/2022,Rio Mondego e afluentes (Penacova),Other species A,Members of Penacova clubs who are federated anglers,0.2,day,
+ZPL-076/2022,Rio Mondego e afluentes (Penacova),Other species B,Residents of Penacova concelho,0.2,day,
+ZPL-076/2022,Rio Mondego e afluentes (Penacova),Other species C,Other anglers,1,day,
+ZPL-161/2024,Rio Alva e afluentes (Terras de Mondalva),A,Over-16s staying in local lodging/tourism in the zone's parishes,1.5,day,
+ZPL-161/2024,Rio Alva e afluentes (Terras de Mondalva),B,Over-16s resident in the zone's parishes,2,day,
+ZPL-161/2024,Rio Alva e afluentes (Terras de Mondalva),C,Over-16s resident elsewhere in Penacova/Arganil,3,day,
+ZPL-161/2024,Rio Alva e afluentes (Terras de Mondalva),D,Over-16s not resident in Penacova/Arganil,5,day,
+ZPL-161/2024,Rio Alva e afluentes (Terras de Mondalva),E,Foreign anglers,10,day,
+ZPL-180/2025,Rio Alva (ZPL da Ronqueira),A,Members of Grupo Desportivo Tabuense,0.5,day,10
+ZPL-180/2025,Rio Alva (ZPL da Ronqueira),B,Anglers from Tábua concelho,2,day,20
+ZPL-180/2025,Rio Alva (ZPL da Ronqueira),C,Other anglers,2.5,day,10
+ZPL-218/2026,Rio Alva (Vila Nova de Poiares),A no-kill,"Concelho residents, lots A and B",1,day,20
+ZPL-218/2026,Rio Alva (Vila Nova de Poiares),A kill,"Concelho residents, lot B only",10,day,
+ZPL-218/2026,Rio Alva (Vila Nova de Poiares),B no-kill,"Portuguese nationals, lots A and B",5,day,20
+ZPL-218/2026,Rio Alva (Vila Nova de Poiares),B kill,"Portuguese nationals, lot B only",15,day,
+ZPL-218/2026,Rio Alva (Vila Nova de Poiares),C no-kill,"Foreigners, lots A and B",5,day,20
+ZPL-218/2026,Rio Alva (Vila Nova de Poiares),C kill,"Foreigners, lot B only",15,day,
+ZPL-218/2026,Rio Alva (Vila Nova de Poiares),D,"Federated anglers, no-kill only",1,day,20
+ZPL-218/2026,Rio Alva (Vila Nova de Poiares),E,"Sport competitions, no-kill only",5,day,80
+ZPL-210/2026,Albufeira de Santa Águeda (Vale Mourisco),A,Residents of Castelo Branco concelho,5,day,4
+ZPL-210/2026,Albufeira de Santa Águeda (Vale Mourisco),B,Other anglers,10,day,4
+ZPL-040/2020,Albufeira da Talagueira,A,Paid-up members and guests,0.05,day,60
+ZPL-040/2020,Albufeira da Talagueira,B,Other anglers,2,day,20
+ZPL-179/2025,Ribeira do Paul,A,Members,1,day,35
+ZPL-179/2025,Ribeira do Paul,B,Covilhã concelho residents,10,day,21
+ZPL-179/2025,Ribeira do Paul,C,Portuguese anglers,10,day,7
+ZPL-179/2025,Ribeira do Paul,D,Foreign anglers,20,day,7
+ZPL-179/2025,Ribeira do Paul,E,Competitions/gatherings run by the association,1,day,70
+ZPL-179/2025,Ribeira do Paul,F,Competitions/gatherings run by others,150,day,70
+ZPL-102/2022,Ribeira de Cortes,A,Residents of Cortes do Meio,1,day,6
+ZPL-102/2022,Ribeira de Cortes,B,Covilhã concelho residents,5,day,3
+ZPL-102/2022,Ribeira de Cortes,C,Other anglers,10,day,9
+ZPL-068/2021,Ribeira de Unhais da Serra,A,ACPEUS members,0.05,day,50
+ZPL-068/2021,Ribeira de Unhais da Serra,B,Riverside anglers and Covilhã concelho residents,7.5,day,10
+ZPL-068/2021,Ribeira de Unhais da Serra,C,Other anglers,15,day,7
+ZPL-042/2020,Rio Zêzere (Clube de Caça e Pesca da Covilhã),A,Club members,0.1,day,35
+ZPL-042/2020,Rio Zêzere (Clube de Caça e Pesca da Covilhã),B,Covilhã concelho residents,3,day,10
+ZPL-042/2020,Rio Zêzere (Clube de Caça e Pesca da Covilhã),C (resident),Other Portuguese or foreign anglers resident in Portugal,6,day,5
+ZPL-042/2020,Rio Zêzere (Clube de Caça e Pesca da Covilhã),C (non-resident),Foreigners not resident in Portugal,8,day,5
+ZPL-037/2020,Rio Zêzere (Associação de Caça e Pesca de Tortosendo),A,Association members,1,day,40
+ZPL-037/2020,Rio Zêzere (Associação de Caça e Pesca de Tortosendo),B,Covilhã concelho residents,5,day,20
+ZPL-037/2020,Rio Zêzere (Associação de Caça e Pesca de Tortosendo),C,Non-residents of Covilhã concelho,7,day,15
+ZPL-190/2025,Albufeira da Capinha,A,Residents of Capinha parish,1,day,15
+ZPL-190/2025,Albufeira da Capinha,B,Residents of Fundão concelho,2.5,day,10
+ZPL-190/2025,Albufeira da Capinha,C,Carp-fishing anglers,10,day,5
+ZPL-190/2025,Albufeira da Capinha,D,Other anglers,5,day,10
+ZPL-135/2023,Ribeira da Meimoa,A,Club members,1,day,30
+ZPL-135/2023,Ribeira da Meimoa,B,Non-members,5,day,20
+ZPL-133/2023,Albufeira de Escarigo,A,Club members,1,day,30
+ZPL-133/2023,Albufeira de Escarigo,B,Non-members,5,day,20
+ZPL-214/2026,Albufeira do Açafal,A,Association members,0.15,day,30
+ZPL-214/2026,Albufeira do Açafal,B,Residents of Vila Velha de Ródão concelho,3,day,15
+ZPL-214/2026,Albufeira do Açafal,C,Other anglers,5,day,15
+ZPL-150/2024,Albufeira da Coutada de Cima,A,Members of the association (Vila Velha de Ródão parish),0.15,day,17
+ZPL-150/2024,Albufeira da Coutada de Cima,B,Residents of Vila Velha de Ródão municipality,3,day,20
+ZPL-150/2024,Albufeira da Coutada de Cima,C,Members using a boat,7.15,day,4
+ZPL-150/2024,Albufeira da Coutada de Cima,D,Carp fishing,7.5,day,5
+ZPL-150/2024,Albufeira da Coutada de Cima,E,Float tube or kayak,7.5,day,5
+ZPL-150/2024,Albufeira da Coutada de Cima,F,Other anglers,5,day,15
+ZPL-150/2024,Albufeira da Coutada de Cima,G,Other anglers using a boat,15,day,4
+ZPL-064/2021,Albufeira da Coutada,A,Members of the Clube dos Amigos da Caça e da Pesca da Coutada e Urgueira,5,day,15
+ZPL-064/2021,Albufeira da Coutada,B,Other anglers,10,day,20
+ZPL-063/2021,Albufeira da Urgueira,A,Members of the Clube dos Amigos da Caça e da Pesca da Coutada e Urgueira,1,day,30
+ZPL-063/2021,Albufeira da Urgueira,B,Other anglers,10,day,20
+ZPL-157/2024,Rio Peio,A,Association members (40% of places),0.5,day,
+ZPL-157/2024,Rio Peio,B,Riverside residents of S. Nicolau parish (30%),1,day,
+ZPL-157/2024,Rio Peio,C,Cabeceiras de Basto residents (20%),2,day,
+ZPL-157/2024,Rio Peio,D,Other anglers (10%),5,day,
+ZPL-090/2022,Rio Vizela (Cepães e Fareja),A,Recreational anglers from Fafe (50% of places),2,day,
+ZPL-090/2022,Rio Vizela (Cepães e Fareja),B,"Other anglers, Portuguese or foreign (40%)",4.99,day,
+ZPL-090/2022,Rio Vizela (Cepães e Fareja),C,Federated competition anglers (10%),0.5,day,
+ZPL-126/2023,Rio Ave (Riba de Ave),A1,Members of Centro Popular de Trabalhadores (A1+A2 = 50% of places),0.5,day,
+ZPL-126/2023,Rio Ave (Riba de Ave),A2,"Members, up to 30 days (1.50 EUR/month)",1.5,month,
+ZPL-126/2023,Rio Ave (Riba de Ave),B,"Federated, INATEL and all other anglers (50%)",2,day,
+ZPL-204/2026,Albufeira da Caniçada e Rio Gerês,A,Members of the Associação de Caça e Pesca da Serra do Gerês (50%),0.1,day,
+ZPL-204/2026,Albufeira da Caniçada e Rio Gerês,B,Non-members resident in Terras de Bouro (20%),3,day,
+ZPL-204/2026,Albufeira da Caniçada e Rio Gerês,C,"Other anglers, Portuguese or foreign (20%)",5,day,
+ZPL-204/2026,Albufeira da Caniçada e Rio Gerês,D,Federated competition anglers (10%),10,day,
+ZPL-188/2025,Rio Homem,A,"Riverside-parish residents, kill fishing",1.5,day,
+ZPL-188/2025,Rio Homem,B,"Riverside-parish residents, no-kill troço 4",0.5,day,
+ZPL-188/2025,Rio Homem,C,"Other residents of the five municipalities, kill fishing",3,day,
+ZPL-188/2025,Rio Homem,D,"Other residents of the five municipalities, no-kill",0.5,day,
+ZPL-188/2025,Rio Homem,E,"Other anglers, kill fishing",4,day,
+ZPL-188/2025,Rio Homem,F,"Other anglers, no-kill",1,day,
+ZPL-188/2025,Rio Homem,G,Collective licence for competitions,100,day,
+ZPL-173/2024,Rio Cávado - Pista de Prado e Cabanelas (margem direita),A,"Club members, up to 30 days (1.00 EUR/month)",1,month,45
+ZPL-173/2024,Rio Cávado - Pista de Prado e Cabanelas (margem direita),B,Non-members,2,day,30
+ZPL-173/2024,Rio Cávado - Pista de Prado e Cabanelas (margem direita),C,Competition and federation anglers,1,day,75
+ZPL-175/2025,Rio Vizela (Vizela) e Ribeiro de Sá,A,Club members and riverside-parish residents (per lot),0.5,day,
+ZPL-175/2025,Rio Vizela (Vizela) e Ribeiro de Sá,B,Vizela residents (per lot),1,day,
+ZPL-175/2025,Rio Vizela (Vizela) e Ribeiro de Sá,C,Anglers from outside Vizela (per lot),2,day,
+ZPL-175/2025,Rio Vizela (Vizela) e Ribeiro de Sá,D,Competition and federation anglers (per lot),3,day,
+ZPL-007/2018,Albufeira do Salgueiro,A,Vilarelhos residents and club members,0.5,day,
+ZPL-007/2018,Albufeira do Salgueiro,B,Residents of Alfândega da Fé municipality,2,day,
+ZPL-007/2018,Albufeira do Salgueiro,C,Other anglers,5,day,
+ZPL-007/2018,Albufeira do Salgueiro,D,Pensioners of the municipality with pension below minimum wage,0,day,
+ZPL-013/2019,Albufeira de Sambade,A,Sambade parish residents,0.5,day,10
+ZPL-013/2019,Albufeira de Sambade,B,Residents of Alfândega da Fé municipality,2,day,10
+ZPL-013/2019,Albufeira de Sambade,C,Other anglers,5,day,26
+ZPL-013/2019,Albufeira de Sambade,D,Sambade pensioners with pension below minimum wage,0,day,4
+ZPL-123/2022,Albufeira de Santa Justa,A,"Residents of Eucísia, Gouveia e Valverde and club members",0.5,day,30
+ZPL-123/2022,Albufeira de Santa Justa,B,Residents of Alfândega da Fé municipality,2,day,20
+ZPL-123/2022,Albufeira de Santa Justa,C,Other anglers,5,day,40
+ZPL-123/2022,Albufeira de Santa Justa,D,Pensioners of the municipality with pension below minimum wage,0.1,day,10
+ZPL-215/2026,Rio Sabor (Rabal),A1,ACPR members (20 places/day),1,day,20
+ZPL-215/2026,Rio Sabor (Rabal),A2,Rabal parish residents,1.5,day,
+ZPL-215/2026,Rio Sabor (Rabal),B,Other Bragança residents,2.5,day,
+ZPL-215/2026,Rio Sabor (Rabal),C,"Other anglers, Portuguese or foreign",4.99,day,
+ZPL-029/2020,Ribeira de Aveleda,A,Association members,1,day,4
+ZPL-029/2020,Ribeira de Aveleda,B,Parish residents,2,day,
+ZPL-029/2020,Ribeira de Aveleda,C,Other Bragança residents,2.5,day,
+ZPL-029/2020,Ribeira de Aveleda,D,Residents of other municipalities,4,day,
+ZPL-029/2020,Ribeira de Aveleda,E,Residents abroad,5,day,
+ZPL-028/2020,Rio de Onor,A,"Members, kill",1,day,8
+ZPL-028/2020,Rio de Onor,B,"Parish residents, kill",2,day,
+ZPL-028/2020,Rio de Onor,C,"Other Bragança residents, kill",2.5,day,
+ZPL-028/2020,Rio de Onor,D,"Other municipalities, kill",4.5,day,
+ZPL-028/2020,Rio de Onor,E,"Residents abroad, kill",6,day,
+ZPL-028/2020,Rio de Onor,F,"Members, no-kill",1,day,3
+ZPL-028/2020,Rio de Onor,G,"Parish residents, no-kill",1.5,day,
+ZPL-028/2020,Rio de Onor,H,"Other Bragança residents, no-kill",2,day,
+ZPL-028/2020,Rio de Onor,I,"Other municipalities, no-kill",3,day,
+ZPL-028/2020,Rio de Onor,J,"Residents abroad, no-kill",5,day,
+ZPL-030/2020,Rio Igrejas,A,Club members,1,day,5
+ZPL-030/2020,Rio Igrejas,B,Parish residents,2,day,
+ZPL-030/2020,Rio Igrejas,C,"Bragança concelho residents, not members or parish",2.5,day,
+ZPL-030/2020,Rio Igrejas,D,Residents outside Bragança concelho,4,day,
+ZPL-030/2020,Rio Igrejas,E,Residents abroad,5,day,
+ZPL-048/2021,Albufeira da Serra Serrada,A1,Association (ACPAM) members,0.1,day,24
+ZPL-048/2021,Albufeira da Serra Serrada,A2,França parish residents and natives,1.5,day,24
+ZPL-048/2021,Albufeira da Serra Serrada,B,Bragança concelho residents,2,day,62
+ZPL-048/2021,Albufeira da Serra Serrada,C,All other anglers,4.99,day,10
+ZPL-049/2021,Rio Sabor,A1,Association (ACPAM) members,0.1,day,24
+ZPL-049/2021,Rio Sabor,A2,França parish residents and natives,1.5,day,24
+ZPL-049/2021,Rio Sabor,B,Bragança concelho residents,2,day,62
+ZPL-049/2021,Rio Sabor,C,All other anglers,4.99,day,10
+ZPL-052/2021,Albufeira de Veiguinhas,A1,Association (ACPAM) members,0.1,day,
+ZPL-052/2021,Albufeira de Veiguinhas,A2,França and Carragosa parish residents and natives,1.5,day,
+ZPL-052/2021,Albufeira de Veiguinhas,B,Bragança concelho residents,2,day,
+ZPL-052/2021,Albufeira de Veiguinhas,C,All other anglers,4.99,day,
+ZPL-050/2021,Açude das Gralhas,A1,Association (ACPAM) members,0.1,day,4
+ZPL-050/2021,Açude das Gralhas,A2,França parish residents and natives,1.5,day,4
+ZPL-050/2021,Açude das Gralhas,B,Bragança concelho residents,2,day,10
+ZPL-050/2021,Açude das Gralhas,C,All other anglers,4.99,day,2
+ZPL-187/2025,Rio Baceiro (ICNF),A,Bragança and Vinhais residents,2.5,day,
+ZPL-187/2025,Rio Baceiro (ICNF),B,All other anglers,5,day,
+ZPL-187/2025,Rio Baceiro (ICNF),C,"Collective, sport fishing events",50,day,
+ZPL-108/2022,Albufeira de Fonte Longa,A,Club members,0.5,day,
+ZPL-108/2022,Albufeira de Fonte Longa,B,Carrazeda de Ansiães residents,2,day,
+ZPL-108/2022,Albufeira de Fonte Longa,C,All other anglers,6,day,
+ZPL-162/2024,Rio Tua,A,Club members,0.1,day,125
+ZPL-162/2024,Rio Tua,B,Mirandela parish residents,1,day,50
+ZPL-162/2024,Rio Tua,C,Mirandela concelho residents,2,day,50
+ZPL-162/2024,Rio Tua,D,All other anglers,5,day,25
+ZPL-162/2024,Rio Tua,E,Competition participants,5,day,
+ZPL-167/2024,Albufeira do Ribeiro Grande e Arco,A,Association members,1,day,
+ZPL-167/2024,Albufeira do Ribeiro Grande e Arco,B,Torre de Moncorvo residents,2,day,
+ZPL-167/2024,Albufeira do Ribeiro Grande e Arco,C,All other anglers,6,day,
+ZPL-167/2024,Albufeira do Ribeiro Grande e Arco,D,Competition participants,2,day,
+ZPL-183/2025,Albufeira do Peneireiro,A,Vila Flor e Nabo residents and club members,0.1,day,60
+ZPL-183/2025,Albufeira do Peneireiro,B,Vila Flor concelho residents,2,day,10
+ZPL-183/2025,Albufeira do Peneireiro,C,Other national anglers,5,day,20
+ZPL-183/2025,Albufeira do Peneireiro,D,Non-residents of Portugal,10,day,10
+ZPL-177/2025,Albufeira de Valtorno,A,Valtorno e Mourão residents and club members,0.1,day,60
+ZPL-177/2025,Albufeira de Valtorno,B,Vila Flor concelho residents,2,day,10
+ZPL-177/2025,Albufeira de Valtorno,C,Other national anglers,5,day,20
+ZPL-177/2025,Albufeira de Valtorno,D,Non-residents of Portugal,10,day,10
+ZPL-202/2026,Albufeira de Prada,A,"Anyone, catch may be kept (Thu, Sat, Sun, holidays)",3,day,
+ZPL-202/2026,Albufeira de Prada,B,"Anyone, catch-and-release only",1.5,day,
+ZPL-202/2026,Albufeira de Prada,C,"Collective, competitions (no kill)",100,day,
+ZPL-032/2020,Rio Rabaçal,A,"Riverside parish residents, kill stretches",1,day,
+ZPL-032/2020,Rio Rabaçal,B,"Riverside parish residents, no-kill",0.5,day,
+ZPL-032/2020,Rio Rabaçal,C,"Other Vinhais parish residents, kill stretches",2,day,
+ZPL-032/2020,Rio Rabaçal,D,"Other Vinhais parish residents, no-kill",0.5,day,
+ZPL-032/2020,Rio Rabaçal,E,"Other anglers, kill stretches",4,day,
+ZPL-032/2020,Rio Rabaçal,F,"Other anglers, no-kill",1,day,
+ZPL-032/2020,Rio Rabaçal,G,"Collective, competitions (no kill)",100,day,
+ZPL-074/2022,Rio Assureira,A,"Vinhais residents, keep",2,day,5
+ZPL-074/2022,Rio Assureira,B,"Non-residents of Vinhais, keep",4,day,5
+ZPL-074/2022,Rio Assureira,C,"Vinhais residents, no-kill",1,day,3
+ZPL-074/2022,Rio Assureira,D,"Non-residents, no-kill",2,day,3
+ZPL-074/2022,Rio Assureira,E,Competition participants,0.5,day,
+ZPL-166/2024,Rio Baceiro (Alfaião),A,"Members and riverside parish residents, keep",2,day,14
+ZPL-166/2024,Rio Baceiro (Alfaião),B,"Bragança and Vinhais residents, keep",2,day,2
+ZPL-166/2024,Rio Baceiro (Alfaião),C,All other anglers,5,day,2
+ZPL-166/2024,Rio Baceiro (Alfaião),D,"Anyone, no-kill",2,day,2
+ZPL-033/2020,Rio Tuela,A,"Riverside parish residents, kill stretches",1,day,
+ZPL-033/2020,Rio Tuela,B,"Riverside parish residents, no-kill",0.5,day,
+ZPL-033/2020,Rio Tuela,C,"Other Bragança and Vinhais residents, kill stretches",2,day,
+ZPL-033/2020,Rio Tuela,D,"Other Bragança and Vinhais residents, no-kill",0.5,day,
+ZPL-033/2020,Rio Tuela,E,"Other anglers, kill stretches",4,day,
+ZPL-033/2020,Rio Tuela,F,"Other anglers, no-kill",1,day,
+ZPL-033/2020,Rio Tuela,G,"Collective, competitions (no kill)",100,day,
+CPD-675,Albufeira de Monte Ruas,A,Members of Associação de Pesca Cerro do Alecrim,1,day,5
+CPD-675,Albufeira de Monte Ruas,B,Residents of Beja municipality,2,day,2
+CPD-675,Albufeira de Monte Ruas,C,Other anglers,4,day,2
+CPD-107,Albufeira da Queimadela e rio Vizela,A,"Riverside residents of Monte e Queimadela, Revelhe and Travassós (20% of licences)",1.5,day,
+CPD-107,Albufeira da Queimadela e rio Vizela,B,Other Fafe residents (50%),1.99,day,
+CPD-107,Albufeira da Queimadela e rio Vizela,C,Other anglers (30%),4.98,day,
+CPD-625,Ribeira de Petimão,A,"Club members and residents of Basto, Alvite e Passos and Basto (São Clemente)",0,day,
+CPD-625,Ribeira de Petimão,B,Residents of Cabeceiras de Basto and Celorico de Basto,1,day,
+CPD-625,Ribeira de Petimão,C,Other anglers from Portugal,1.5,day,
+CPD-625,Ribeira de Petimão,D,Foreign anglers,2,day,
+CPD-302,Rio Fafião,A,Members of Associação de Caça e Pesca Alto da Cumieira e Pisquedo,0,day,
+CPD-302,Rio Fafião,B,Residents of Montalegre and Terras de Bouro,2,day,
+CPD-302,Rio Fafião,C,Other anglers,4.99,day,
+CPD-519,Albufeira de Vale de Armeiro (Rebordelo),A,"Residents of the riverside parishes, with keep",0.4,day,
+CPD-519,Albufeira de Vale de Armeiro (Rebordelo),B,"Other Vinhais/Valpaços residents, with keep",1.4,day,
+CPD-519,Albufeira de Vale de Armeiro (Rebordelo),C,"Non-residents of Vinhais/Valpaços, with keep",3.4,day,
+CPD-519,Albufeira de Vale de Armeiro (Rebordelo),D,"Riverside parish residents, catch-and-release",0,day,
+CPD-519,Albufeira de Vale de Armeiro (Rebordelo),E,"Other Vinhais/Valpaços residents, catch-and-release",0.4,day,
+CPD-519,Albufeira de Vale de Armeiro (Rebordelo),F,"Non-residents, catch-and-release",1,day,
+CPD-519,Albufeira de Vale de Armeiro (Rebordelo),G,Competition participants (catch-and-release only),0.5,day,
+CPD-309,Ribeira de Penacal,A,ARACPA members resident in Alfaião,1,day,5
+CPD-309,Ribeira de Penacal,B,Other ARACPA members and non-member Alfaião residents,2,day,13
+CPD-309,Ribeira de Penacal,C,Other anglers,4.99,day,2
+CPD-673,Albufeira do Pepa,A,Anglers from Proença-a-Nova municipality,1.5,day,
+CPD-673,Albufeira do Pepa,B,Other anglers,4.99,day,
+CPD-673,Albufeira do Pepa,C,"Sport competition participants (residents 1.50, others 4.99)",1.5,day,
+CPD-679,Rio Foja e Vala Real,A,Members of Clube de Caçadores de Maiorca,0.5,day,
+CPD-679,Rio Foja e Vala Real,B,Cultural/sports associations of Ereira and Maiorca,0,day,
+CPD-679,Rio Foja e Vala Real,C,Accredited sport anglers from national and international bodies,0.5,day,
+CPD-679,Rio Foja e Vala Real,D,Residents of Montemor-o-Velho or Figueira da Foz,1,day,
+CPD-679,Rio Foja e Vala Real,E,Other anglers,1.5,day,
+CPD-671,Albufeira da Senhora do Anjo (Malarranha Grande),Residents,Residents of Mora municipality,1,day,
+CPD-671,Albufeira da Senhora do Anjo (Malarranha Grande),Non-residents,Non-residents of the municipality,1.75,day,
+CPD-671,Albufeira da Senhora do Anjo (Malarranha Grande),Retired,Retired people with family income below the national minimum wage,0.5,day,
+CPD-671,Albufeira da Senhora do Anjo (Malarranha Grande),Foreign,Non-resident foreigners,3.75,day,
+CPD-689,Rio Ferreira e rio Eiriz (Paços de Ferreira),A,"Club members, riverside anglers of Frazão, Arreigada, Paços de Ferreira, Modelos and Meixomil, and FPPD members",1.5,day,
+CPD-689,Rio Ferreira e rio Eiriz (Paços de Ferreira),B,Other residents of Paços de Ferreira,2,day,
+CPD-689,Rio Ferreira e rio Eiriz (Paços de Ferreira),C,Other anglers,4,day,
+CPD-214,Rio Marão e ribeira de Murgido,A,Riverside anglers of Candemil and Ansiães and club members (50%),1.5,day,
+CPD-214,Rio Marão e ribeira de Murgido,B,Amarante residents (30%),1.9,day,
+CPD-214,Rio Marão e ribeira de Murgido,C,Other anglers (20%),3.5,day,
+CPD-681,Rio Ovelha (Marco de Canaveses),A,"Members of Marco de Canaveses clubs, FPPD members and under-16s",0,day,
+CPD-681,Rio Ovelha (Marco de Canaveses),B,Other Marco de Canaveses residents,2,day,
+CPD-681,Rio Ovelha (Marco de Canaveses),C,Other anglers,2.5,day,
+CPD-271,Albufeira de Santa Margarida da Coutada,Under-16,Under 16,0,day,
+CPD-271,Albufeira de Santa Margarida da Coutada,Resident,Residents of Constância,1,day,
+CPD-271,Albufeira de Santa Margarida da Coutada,Native,People born in Constância,1,day,
+CPD-271,Albufeira de Santa Margarida da Coutada,Non-resident,Non-residents,1.5,day,
+CPD-544,Albufeira de Vale Cobrão,Under-16,Under 16,0,day,
+CPD-544,Albufeira de Vale Cobrão,Resident,Benavente residents 16+,1,day,
+CPD-544,Albufeira de Vale Cobrão,Non-resident,Non-residents 16+,1.5,day,
+CPD-544,Albufeira de Vale Cobrão,Retired,Retired with household income below national minimum wage,0.25,day,
+CPD-544,Albufeira de Vale Cobrão,Foreign,Non-resident foreigners,3.74,day,
+CPD-284,Rio Ázere e ribeira do Porto Avelar,A,Residents of the concession parishes,1,day,
+CPD-284,Rio Ázere e ribeira do Porto Avelar,B,Other Arcos de Valdevez residents,2,day,
+CPD-284,Rio Ázere e ribeira do Porto Avelar,C,Other anglers,4.99,day,
+CPD-677,"Albufeira de Salamonde, rio Cabril e rio Pincães",A,Members of Associação de Caça e Pesca Alto da Cumieira e Pisquedo,0,day,
+CPD-677,"Albufeira de Salamonde, rio Cabril e rio Pincães",B,Montalegre residents,2,day,
+CPD-677,"Albufeira de Salamonde, rio Cabril e rio Pincães",C,Other anglers,4.99,day,
+CPD-101,Albufeira de Vila Chã,A,Members of Alijó hunting/fishing clubs,0.5,day,
+CPD-101,Albufeira de Vila Chã,B,Alijó residents,1,day,
+CPD-101,Albufeira de Vila Chã,C,Other Portuguese-resident anglers,3,day,
+CPD-101,Albufeira de Vila Chã,D,Non-residents,4,day,
+CPD-676,Ribeira de Tanha,A,Club members,0.5,day,
+CPD-676,Ribeira de Tanha,B,"Residents of Abaças, Andrães and Nogueira e Ermida",1.5,day,
+CPD-676,Ribeira de Tanha,C,Other Vila Real residents,2,day,
+CPD-676,Ribeira de Tanha,D,Other anglers,4.99,day,
+CPD-672,Rio Alfusqueiro e rio Couto,A,Club members,1,day,12
+CPD-672,Rio Alfusqueiro e rio Couto,B,Residents of Vouzela and Oliveira de Frades,2,day,24
+CPD-672,Rio Alfusqueiro e rio Couto,C,Other anglers,4.99,day,4
+CPD-362,Rio Dinha e ribeira das Lanças,a,Club members,0,day,50
+CPD-362,Rio Dinha e ribeira das Lanças,b,Tondela residents,2,day,
+CPD-362,Rio Dinha e ribeira das Lanças,c,Non-residents of Tondela,4.99,day,
+CPD-312,Rio Paiva e ribeira do Paul,A,Club members,0,day,45
+CPD-312,Rio Paiva e ribeira do Paul,B,Non-member residents of Vila Nova de Paiva and Sátão,2,day,9
+CPD-312,Rio Paiva e ribeira do Paul,C,Other anglers,4.99,day,6
+CPD-332,Albufeira de Ranhados,District,Residents of Guarda district,4.99,day,15
+CPD-332,Albufeira de Ranhados,Meda,Residents of Meda,2,day,10
+CPD-332,Albufeira de Ranhados,Others,Other Portuguese anglers,4.99,day,20
+CPD-332,Albufeira de Ranhados,Foreign,Foreign anglers,4.99,day,10
+CPD-332,Albufeira de Ranhados,Retired/minors,Retired Meda residents and accompanied under-16s,1.5,day,10
+CPD-332,Albufeira de Ranhados,Members,Association members,1,day,35
+CPD-365,Albufeira da Figueira,Members,"Club members, and members/retirees with income below minimum wage",0,day,
+CPD-365,Albufeira da Figueira,Elvas,Residents of Elvas,2,day,
+CPD-365,Albufeira da Figueira,Residents PT,Other residents of Portugal,3,day,
+CPD-365,Albufeira da Figueira,Foreign,Non-resident foreigners,4.99,day,
+CPD-364,Albufeira do Ribeiro de Vale do Cogulo,Under-16,Members' children under 16,0,day,
+CPD-364,Albufeira do Ribeiro de Vale do Cogulo,Members,Club members,1,day,
+CPD-364,Albufeira do Ribeiro de Vale do Cogulo,Alagoa,Residents of Alagoa,1.5,day,
+CPD-364,Albufeira do Ribeiro de Vale do Cogulo,Portalegre,Residents of Portalegre municipality,2,day,
+CPD-364,Albufeira do Ribeiro de Vale do Cogulo,Others,Other anglers,2.5,day,
+ZPR-ALBUFEIRA-DO-ERMAL,Albufeira do Ermal,A,Individual,0,day,
+ZPR-ALBUFEIRA-DO-ERMAL,Albufeira do Ermal,B,"Collective, for sport competition participants",30,day,
+ZPR-LAGOAS-DA-SERRA-DA-ESTRELA,Lagoas da Serra da Estrela,Coletiva,"Participants in authorised sport competitions (per lake per day, bought by organiser)",120,day,
+ZPR-RIO-CABREIRO,Rio Cabreiro (Arcos de Valdevez),A,Residents of Arcos de Valdevez (25% of licences),3,day,
+ZPR-RIO-CABREIRO,Rio Cabreiro (Arcos de Valdevez),B,Other anglers,6,day,
+ZPR-RIO-CABREIRO,Rio Cabreiro (Arcos de Valdevez),C,"Collective, sport competitions",30,day,
+ZPR-RIO-FERREIRA,Rio Ferreira (Paredes),A,Individual,0,day,
+ZPR-RIO-FERREIRA,Rio Ferreira (Paredes),B,"Collective, for sport competition participants",30,day,
+ZPR-RIO-LABRUJA,Rio Labruja (Ponte de Lima),A,Residents of Ponte de Lima (25% of licences),3,day,
+ZPR-RIO-LABRUJA,Rio Labruja (Ponte de Lima),B,Other anglers,6,day,
+ZPR-RIO-LABRUJA,Rio Labruja (Ponte de Lima),C,"Collective, sport competitions",40,day,
+ZPR-RIO-OLO,Rio Olo (Vila Real / Mondim de Basto / Amarante),A,"Riverside parish residents, with keep",1,day,
+ZPR-RIO-OLO,Rio Olo (Vila Real / Mondim de Basto / Amarante),B,"Riverside parish residents, catch-and-release",0.5,day,
+ZPR-RIO-OLO,Rio Olo (Vila Real / Mondim de Basto / Amarante),C,"Other residents of vila real, mondim de basto and amarante, with keep",3,day,
+ZPR-RIO-OLO,Rio Olo (Vila Real / Mondim de Basto / Amarante),D,"Other residents of vila real, mondim de basto and amarante, catch-and-release",0.5,day,
+ZPR-RIO-OLO,Rio Olo (Vila Real / Mondim de Basto / Amarante),E,"Other anglers, with keep",4,day,
+ZPR-RIO-OLO,Rio Olo (Vila Real / Mondim de Basto / Amarante),F,"Other anglers, catch-and-release",1,day,
+ZPR-RIO-OLO,Rio Olo (Vila Real / Mondim de Basto / Amarante),G,"Collective, competitions (catch-and-release)",60,day,
+ZPR-RIO-TÂMEGA,"Rio Tâmega (Formão, Amarante)",A,Individual,0,day,
+ZPR-RIO-TÂMEGA,"Rio Tâmega (Formão, Amarante)",B,"Collective, for sport competition participants",30,day,
+ZPR-RIO-TROVELA,Rio Trovela (Ponte de Lima),A,Residents of Ponte de Lima (25% of licences),3,day,
+ZPR-RIO-TROVELA,Rio Trovela (Ponte de Lima),B,Other anglers,6,day,
+ZPR-RIO-TROVELA,Rio Trovela (Ponte de Lima),C,"Collective, sport competitions",40,day,
+ZPR-RIO-VADE,Rio Vade (Vila Verde / Ponte da Barca),A,Residents of Vila Verde and Ponte da Barca (25% of licences),3,day,
+ZPR-RIO-VADE,Rio Vade (Vila Verde / Ponte da Barca),B,Other anglers,6,day,
+ZPR-RIO-VADE,Rio Vade (Vila Verde / Ponte da Barca),C,"Collective, sport competitions",40,day,
+ZPR-RIO-VEZ,Rio Vez (Monção / Arcos de Valdevez),A,Residents of Monção and Arcos de Valdevez (25% of licences),3,day,
+ZPR-RIO-VEZ,Rio Vez (Monção / Arcos de Valdevez),B,Other anglers,6,day,
+ZPR-RIO-VEZ,Rio Vez (Monção / Arcos de Valdevez),C,"Collective, sport competitions",60,day,
