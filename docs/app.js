@@ -28,7 +28,7 @@ L.control.attribution({prefix:false,position:'bottomright'}).addAttribution('<a 
 map.fitBounds(PT);
 const R={};['land','water','roads','free','casing','zones'].forEach((p,i)=>{map.createPane(p).style.zIndex=300+i*10;if(p!='zones')map.getPane(p).style.pointerEvents='none';R[p]=L.canvas({pane:p,padding:.25,tolerance:p=='zones'?9:0})});
 map.createPane('names').style.zIndex=345;map.getPane('names').style.pointerEvents='none';   // under the zones, so names never hide one
-const labels=L.layerGroup().addTo(map);
+const labels=L.layerGroup().addTo(map);let written=[];     // river names on screen: [box, name, point on the river]
 const CAPITAL=new Set('Lisboa,Porto,Braga,Bragança,Viana do Castelo,Vila Real,Viseu,Guarda,Aveiro,Coimbra,Castelo Branco,Leiria,Santarém,Portalegre,Évora,Setúbal,Beja,Faro'.split(','));
 const dark=()=>getComputedStyle(document.documentElement).colorScheme=='dark'||(getComputedStyle(document.documentElement).colorScheme!='light'&&matchMedia('(prefers-color-scheme:dark)').matches);
 const PAL={light:{land:'#fbfbf2',edge:'#d8c5ae',abroad:'#e9e8df',water:'#a4cfe0',river:'#8fc0d5',road1:'#cf9a6b',road2:'#d9b894',road3:'#e3d3bd',road4:'#e3d9ca',open:'#0a55b5',closed:'#b3341f',check:'#e09a00',none:'#8b979c',case:'#ffffff',ring:'#13242e',sel:'#d6127e'},
@@ -66,7 +66,7 @@ function zoomed(){
   drawLabels();
 }
 function drawLabels(){
-  labels.clearLayers();
+  labels.clearLayers();written=[];
   const z=map.getZoom(),b=map.getBounds(),size=map.getSize(),used=[],rank={city:0,town:1,riv:2,village:3,hamlet:4};let n=0;
   const c=[];
   for(const x of names){
@@ -89,7 +89,7 @@ function drawLabels(){
       if(!hit)break;
     }
     if(!r||least>(x.t=='city'?1:0))continue;
-    used.push(r);n++;labels.addLayer(L.marker(p,{pane:'names',interactive:false,keyboard:false,icon:L.divIcon({className:'lab',iconSize:[0,0],html:el('span',{class:x.t,style:`left:${at[0]}px;top:${at[1]}px`},x.n)})}));
+    used.push(r);n++;if(x.t=='riv')written.push([r,x.n,p]);labels.addLayer(L.marker(p,{pane:'names',interactive:false,keyboard:false,icon:L.divIcon({className:'lab',iconSize:[0,0],html:el('span',{class:x.t,style:`left:${at[0]}px;top:${at[1]}px`},x.n)})}));
   }
 }
 
@@ -125,7 +125,7 @@ function place(z){
 let relabel;const labelsSoon=()=>{clearTimeout(relabel);relabel=setTimeout(drawLabels,60)};
 
 /* ---------- rivers and reservoirs outside the zones ---------- */
-const TILES=new Set('13_82 13_83 14_76 14_77 14_78 14_79 14_80 14_81 14_82 14_83 15_74 15_75 15_76 15_77 15_78 15_79 15_80 15_81 15_82 15_83 16_73 16_74 16_75 16_76 16_77 16_78 16_79 16_80 16_81 16_82 16_83 17_74 17_75 17_76 17_77 17_78 17_79 17_80 17_81 17_82 17_83 17_84 18_74 18_75 18_76 18_77 18_78 18_79 18_80 18_81 18_82 18_83 18_84 19_76 19_77 19_78 19_79'.split(' '));
+let TILES={};   // map squares: name -> how far their rivers reach [south, west, north, east], from waters.json
 let N=null,REF={},BANS={},NAMESX=null;const tiles={},freeOn=()=>S.fFree!='no'&&!S.fKeep;
 const freeNow=k=>{const[c,x]=k.split('|');return Rules.water(N,c,+x,S.date,S.species)};
 const LAKE='lu5BP';
@@ -139,7 +139,7 @@ function freeLayers(rows,k,far){
   for(const[n,c,ref,x,big,g]of rows){
     const lake=LAKE.includes(c)&&!far,parts=lake?g.map(p=>p.map(q=>decode(q,k))):g.map(q=>decode(q,k));
     (G[`${c}|${x}|${big}`]??=[]).push(...parts);
-    if(!far){let a=90,b=180,d=-90,e=-180;for(const p of(lake?parts.flat():parts))for(const q of p){if(q[0]<a)a=q[0];if(q[0]>d)d=q[0];if(q[1]<b)b=q[1];if(q[1]>e)e=q[1]}recs.push({free:1,n,c,ref,x,big,parts,lake,box:[a,b,d,e]})}
+    {let a=90,b=180,d=-90,e=-180;for(const p of(lake?parts.flat():parts))for(const q of p){if(q[0]<a)a=q[0];if(q[0]>d)d=q[0];if(q[1]<b)b=q[1];if(q[1]>e)e=q[1]}recs.push({free:1,n,c,ref,x,big,parts,lake,box:[a,b,d,e]})}
   }
   const ls=Object.entries(G).map(([k,p])=>{const o={pane:'free',renderer:R.free,interactive:false,smoothFactor:far?1:1.4,...freeStyle(k,far)};const l=LAKE.includes(k[0])?L.polygon(p,o):L.polyline(p,{...o,fill:false});l.k=k;l.far=far;return l});
   return{group:L.layerGroup(ls),ls,recs};
@@ -150,23 +150,37 @@ function freeView(){
   const near=map.getZoom()>=8.5,b=map.getBounds().pad(.1);
   if(far)near||!freeOn()?map.removeLayer(far.group):map.addLayer(far.group);
   const want=new Set;
-  if(near&&freeOn())for(let x=Math.floor(b.getWest()*2);x<=b.getEast()*2;x++)for(let y=Math.floor(b.getSouth()*2);y<=b.getNorth()*2;y++){const k=`${-x}_${y}`;if(TILES.has(k))want.add(k)}
+  if(near&&freeOn())for(const[k,[s,w,n,e]]of Object.entries(TILES))if(s<=b.getNorth()&&n>=b.getSouth()&&w<=b.getEast()&&e>=b.getWest())want.add(k);
   for(const k of want){
-    if(!tiles[k]){tiles[k]={};get(`water/${k}.json`).then(r=>{Object.assign(tiles[k],freeLayers(r,1e5));freeView();if(sel?.free)mark(sel)}).catch(()=>delete tiles[k])}
+    if(!tiles[k]){tiles[k]={};get(`water/${k}.json`).then(r=>{Object.assign(tiles[k],freeLayers(r,1e5));freeView();if(sel?.free)mark(sel);aimed()}).catch(()=>delete tiles[k])}
     else if(tiles[k].group&&!map.hasLayer(tiles[k].group)){tiles[k].ls.forEach(l=>l.setStyle(freeStyle(l.k)));map.addLayer(tiles[k].group)}
   }
   for(const k in tiles)if(!want.has(k)&&tiles[k].group&&map.hasLayer(tiles[k].group))map.removeLayer(tiles[k].group);
 }
 function freePaint(){if(!N)return;for(const t of[far,...Object.values(tiles)])t?.ls?.forEach(l=>{if(map.hasLayer(t.group))l.setStyle(freeStyle(l.k,l.far))})}
-function hitFree(p){
-  if(!N||!freeOn()||map.getZoom()<8.5)return null;
-  const q=map.latLngToLayerPoint(p),tol=matchMedia('(pointer:coarse)').matches?18:9,pad=tol*360/(256*2**map.getZoom());let best=null,bd=tol;
-  for(const k in tiles)if(tiles[k].recs&&map.hasLayer(tiles[k].group))for(const r of tiles[k].recs){
+// p: where on the map. name: only this river, and look a little further for it
+function hitFree(p,name){
+  const low=map.getZoom()<8.5;
+  if(!N||!freeOn()||low&&!far)return null;
+  const q=map.latLngToLayerPoint(p),tol=name||matchMedia('(pointer:coarse)').matches?18:9,pad=tol*360/(256*2**map.getZoom());let best=null,bd=tol,on=null;
+  for(const t of low?[far]:Object.values(tiles))if(t.recs&&map.hasLayer(t.group))for(const r of t.recs){
+    if(name&&r.n!=name)continue;
     const b=r.box;if(p.lat<b[0]-pad||p.lat>b[2]+pad||p.lng<b[1]-pad||p.lng>b[3]+pad||freeStyle(`${r.c}|${r.x}|${r.big}`).opacity==0)continue;
     if(r.lake){for(const rings of r.parts){let inside=false;for(const a of rings)for(let i=0,j=a.length-1;i<a.length;j=i++)if((a[i][0]>p.lat)!=(a[j][0]>p.lat)&&p.lng<(a[j][1]-a[i][1])*(p.lat-a[i][0])/(a[j][0]-a[i][0])+a[i][1])inside=!inside;if(inside&&bd>4){bd=4;best=r}}continue}
-    for(const a of r.parts){let u=null;for(const v of a){if(Math.abs(v[0]-p.lat)>.05||Math.abs(v[1]-p.lng)>.05){u=null;continue}const w=map.latLngToLayerPoint(v);if(u){const d=L.LineUtil.pointToSegmentDistance(q,u,w)-(r.n?1:0);if(d<bd){bd=d;best=r}}u=w}}
+    const reach=low?1:.05;
+    for(const a of r.parts){let u=null;for(const v of a){if(Math.abs(v[0]-p.lat)>reach||Math.abs(v[1]-p.lng)>reach){u=null;continue}const w=map.latLngToLayerPoint(v);if(u){const d=L.LineUtil.pointToSegmentDistance(q,u,w)-(r.n?1:0);if(d<bd){bd=d;best=r;on=[u,w]}}u=w}}
   }
+  if(best&&low)return{...best,low,on:map.layerPointToLatLng(L.LineUtil.closestPointOnSegment(q,...on))};
   return best&&{...best,at:[p.lat,p.lng],now:Rules.water(N,best.c,best.x,S.date,S.species)};
+}
+// the whole-country view holds simplified lines, so a click there zooms in first and picks the river once its detail has loaded
+let aim=null;
+function aimed(){if(!aim||map.getZoom()<8.5)return;const h=hitFree(aim.p,aim.n);if(h&&!h.low){aim=null;show(h)}}
+function named(q){const w=written.find(([b])=>q.x>=b[0]+12&&q.x<=b[2]-12&&q.y>=b[1]+8&&q.y<=b[3]-8);return w&&hitFree(L.latLng(w[2]),w[1])}
+function pickFree(e){
+  const h=hitFree(e.latlng)||named(e.containerPoint);aim=null;if(!h)return;
+  if(!h.low)return show(h);
+  aim={p:h.on,n:h.n};map.setView(h.on,10);aimed();
 }
 const picked=L.layerGroup().addTo(map);
 function mark(f){      // draw the chosen river again, in the selection colour
@@ -195,7 +209,7 @@ function freeView2(f){
   if(miss)out.push(el('div',{class:'warn'},el('p',{},T('ICNF lists this stream as trout water, but it could not be found on the map{0}. The rules below still apply to it.',ref&&f.where?' ('+f.where+')':''))));
   const ban=BANS[f.ref];
   if(ban)out.push(...banBox(ban));
-  else if(trout)out.push(...bansOn(b=>b.w.includes(f.n)));
+  else if(f.c!='s')out.push(...bansOn(b=>b.w.includes(f.n)));
   if(trout&&ref?.q)out.push(el('div',{class:'warn'},el('p',{},text(ref.q))));
   const c0=f.box?[(f.box[0]+f.box[2])/2,(f.box[1]+f.box[3])/2]:null,base=plain(f.n);
   const zs=base&&c0?Z.filter(z=>plain(z.w).split(/;\s*/).some(w=>w==base)&&Math.hypot(z.p[0]-c0[0],(z.p[1]-c0[1])*.76)<.45):[];
@@ -330,8 +344,8 @@ let wait;for(const k of FIELDS)$(k).addEventListener('input',e=>{S[k]=e.target.v
 $('reset').addEventListener('click',()=>{for(const k of FIELDS.slice(1)){S[k]='';$(k).value=''}refresh()});
 $('moreInfo').addEventListener('click',e=>{e.preventDefault();$('disclaimer').scrollIntoView({block:'start'})});
 $('less').addEventListener('click',()=>sheet($('panel').className=='low'?'':'low'));$('more').addEventListener('click',()=>sheet($('panel').className=='full'?'':'full'));
-map.on('zoomend',zoomed);map.on('moveend',()=>{freeView();drawLabels()});map.on('click',e=>{const h=hitFree(e.latlng);if(h)show(h)});
-let hov=0;map.on('mousemove',e=>{const t=performance.now();if(t-hov<70||map.getZoom()<8.5)return;hov=t;map.getContainer().classList.toggle('hit',!!hitFree(e.latlng))});
+map.on('zoomend',zoomed);map.on('moveend',()=>{freeView();drawLabels()});map.on('click',pickFree);map.on('moveend',aimed);
+let hov=0;map.on('mousemove',e=>{const t=performance.now();if(t-hov<70)return;hov=t;map.getContainer().classList.toggle('hit',!!(hitFree(e.latlng)||named(e.containerPoint)))});
 function theme(){const n=PAL[dark()?'dark':'light'];if(n==C)return;C=n;for(const[l,t]of styled)l.setStyle(LOOK[t](C));Z.forEach(paint);freePaint();mark(sel)}
 matchMedia('(prefers-color-scheme:dark)').addEventListener('change',theme);const themeWatch=new MutationObserver(theme);themeWatch.observe(document.documentElement,{attributes:true,attributeFilter:['data-theme']});
 const sizeWatch=new ResizeObserver(()=>map.invalidateSize());sizeWatch.observe($('map'));
@@ -400,7 +414,7 @@ async function start(){
   words();for(const k of FIELDS)$(k).value=S[k];$('date').value=S.date;
   refresh();map.invalidateSize();map.fitBounds(PT,{paddingBottomRight:[0,34]});
   const z=byId[location.hash.slice(1)];if(z)show(z,1);
-  Promise.all([get('waters.json'),get('far.json')]).then(([w,f])=>{N=w[0].nat;REF=w[0].refs;BANS=w[0].bans||{};far=freeLayers(f,1e4,1);freeView();refresh();get('names.json').then(n=>{NAMESX=n;if(S.q)refresh()}).catch(()=>{})}).catch(()=>busy(T('Rivers outside the concessions could not be loaded. Zones still work.')));
+  Promise.all([get('waters.json'),get('far.json')]).then(([w,f])=>{N=w[0].nat;REF=w[0].refs;BANS=w[0].bans||{};TILES=w[0].tiles;far=freeLayers(f,1e4,1);freeView();refresh();get('names.json').then(n=>{NAMESX=n;if(S.q)refresh()}).catch(()=>{})}).catch(()=>busy(T('Rivers outside the concessions could not be loaded. Zones still work.')));
   get('base.json').then(r=>{addBase(r,1e4);busy();zoomed()}).catch(()=>busy(T('The background map could not be loaded. Zones still work.')));
 }
 start();

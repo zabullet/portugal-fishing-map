@@ -17,6 +17,6 @@ If you reuse the data, credit this project and the sources below, and share any 
   - The facts were read from these documents and rewritten. ICNF takes no responsibility for this map or for how the data is used. It is a guide only and does not replace the official information.
 - **OpenStreetMap**: © OpenStreetMap contributors. Available under the Open Database License, https://www.openstreetmap.org/copyright.
 - **Overture Maps Foundation**, release 2026-12-16, https://overturemaps.org. Base, transportation and divisions themes, ODbL. Overture's own source list is at https://docs.overturemaps.org/attribution/.
-- **Município de Ponte de Lima**, Regulamento n.º 274/2025, for the local ban in `data/local_bans.csv`.
+- Local bans in `data/local_bans.csv`: **Município de Ponte de Lima**, Regulamento n.º 274/2025, and **APDL**, Normas de Segurança Marítima e Portuária do Porto de Leixões.
 
 Spanish and Portuguese texts are machine translations of the English data. The Portuguese ICNF document is always the authority.

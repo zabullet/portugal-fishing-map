@@ -2755,6 +2755,7 @@
 ["Corgo da Lebasta","m","108 31",[41.6962,-7.8752,41.7235,-7.85],[41.71265,-7.86499],"Montalegre"],
 ["Corga de Lebesta","x","108 31 05",null,null,"near Rio Rabagão"],
 ["Ribeiro do Lebução","t","201 58 22 24",[41.762,-7.263,41.7764,-7.2203],[41.76524,-7.24481],"Chaves, Valpaços"],
+["Rio Leça","p","BAN-02",[41.1814,-8.7063,41.1955,-8.683],[41.18849,-8.69487],"Maia, Matosinhos, Santo Tirso, Valongo"],
 ["Rio Leça","g","",[41.1833,-8.7032,41.322,-8.3982],[41.23622,-8.64366],"Maia, Matosinhos, Santo Tirso, Valongo"],
 ["Ribeira da Leça","g","",[39.0276,-7.4976,39.0651,-7.3738],[39.02829,-7.47421],"Monforte"],
 ["Ribeiro da Leira","t","201 03",[40.962,-8.4846,40.9639,-8.4807],[40.96321,-8.48253],"Santa Maria da Feira"],
@@ -5457,5 +5458,6 @@
 ["Rib. do Zoio","x","201 58 31 07 12",null,null,"near Rio do Macedo ou Zoio"],
 ["Rio do Zonho","t","719 42",[40.8012,-7.842,40.8154,-7.8105],[40.80149,-7.81058],"Viseu"],
 ["Ribeira do Zorro","g","",[39.4758,-7.7237,39.4866,-7.6805],[39.47863,-7.70841],"Nisa"],
-["Lagoa de São Pedro de Arcos","P","BAN-01",[41.7637,-8.6424,41.7679,-8.6393],[41.76582,-8.64071],"Ponte de Lima"]
+["Lagoa de São Pedro de Arcos","P","BAN-01",[41.7637,-8.6424,41.7679,-8.6393],[41.76582,-8.64071],"Ponte de Lima"],
+["Ribeira do Regadio","p","BAN-02",[41.1913,-8.6871,41.193,-8.6833],[41.19214,-8.68519],""]
 ]
