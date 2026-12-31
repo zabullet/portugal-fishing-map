@@ -62,6 +62,8 @@ a{color:var(--link);text-underline-offset:3px}
 #grip{display:none}
 .lab{white-space:nowrap;pointer-events:none;font-size:13px;line-height:1;color:var(--ink);text-shadow:0 0 3px var(--halo),0 0 3px var(--halo),0 0 3px var(--halo),0 0 4px var(--halo);--halo:light-dark(#fff,#0a161d)}
 .lab span{position:absolute;transform:translate(-50%,-50%)}.lab .city{font-size:16px;font-weight:800}.lab .town{font-weight:600}.lab .riv{font-style:italic;color:light-dark(#1f6480,#8cc3d8)}.lab .hamlet{color:var(--soft)}
+#locate{display:grid;place-items:center;width:44px;height:44px;min-height:0;padding:0;border:0;border-radius:2px}
+#locate::before{content:"";width:22px;height:22px;background:radial-gradient(circle,currentColor 1.5px,transparent 2px 5px,currentColor 5.5px 7px,transparent 7.5px),linear-gradient(currentColor,currentColor) top/2px 4px no-repeat,linear-gradient(currentColor,currentColor) bottom/2px 4px no-repeat,linear-gradient(currentColor,currentColor) left/4px 2px no-repeat,linear-gradient(currentColor,currentColor) right/4px 2px no-repeat}
 .langs{display:flex;background:var(--bg);overflow:hidden}.langs button{border:0;border-radius:0;font-size:14px;font-weight:600;min-width:44px;padding:0 8px}.langs button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
 #unofficial{margin:0;padding:8px 16px;font-size:14px;border-bottom:1px solid var(--line)}#unofficial a{white-space:nowrap}#note h2{font-size:16px;color:var(--ink);margin:18px 0 6px}
 .leaflet-container a{color:var(--link)}.leaflet-bar a{width:44px!important;height:44px!important;line-height:44px!important;background:var(--bg)!important;color:var(--ink)!important;border-color:var(--line)!important}

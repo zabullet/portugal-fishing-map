@@ -346,6 +346,7 @@ function words(){                // everything written in index.html, plus the s
   document.documentElement.lang=LANG;document.title=T('Portugal fishing zones');
   for(const e of document.querySelectorAll('[data-t]')){e.dataset.t||=e.textContent.trim();e.textContent=T(e.dataset.t)}
   for(const e of document.querySelectorAll('[aria-label]')){e.dataset.a||=e.getAttribute('aria-label');e.setAttribute('aria-label',T(e.dataset.a))}
+  $('locate').title=T('Show my location');
   for(const[c,t]of[['in','Zoom in'],['out','Zoom out']]){const e=document.querySelector('.leaflet-control-zoom-'+c);e.title=T(t);e.setAttribute('aria-label',T(t))}
   for(const b of document.querySelectorAll('[data-lang]'))b.setAttribute('aria-pressed',b.dataset.lang==LANG);
   const first=k=>k.split(' /')[0],name=k=>{const n=fish(k);return n.includes('(')||plain(n).replace(/-/g,' ')==plain(first(k)).replace(/-/g,' ')?n:`${n} (${first(k).toLowerCase()})`};
@@ -358,6 +359,30 @@ pick.onAdd=()=>{const d=el('div',{class:'langs leaflet-bar',role:'group','aria-l
   b.addEventListener('click',async()=>{chosen=k;await language(k);history.replaceState(null,'',location.pathname+'?lang='+k+location.hash);refresh()});return b}));
   L.DomEvent.disableClickPropagation(d);return d};
 pick.addTo(map);L.control.zoom({position:'topright'}).addTo(map);
+
+/* ---------- where am I ---------- */
+// The position stays in the browser: it is only drawn on the map, never sent or saved.
+map.createPane('me').style.zIndex=640;map.getPane('me').style.pointerEvents='none';
+const here=L.layerGroup().addTo(map),finder=L.control({position:'topright'});let told,asking=0;
+const tell=t=>{clearTimeout(told);busy(t);told=setTimeout(busy,6000)};
+function locate(){
+  if(asking)return;
+  if(!navigator.geolocation)return tell(T('This browser cannot give your location.'));
+  asking=1;clearTimeout(told);busy(T('Finding your location…'));
+  navigator.geolocation.getCurrentPosition(({coords:c})=>{
+    asking=0;const p=[c.latitude,c.longitude];here.clearLayers();
+    if(!map.options.maxBounds.contains(p))return tell(T('You are outside the area of this map.'));
+    busy();
+    L.circle(p,{pane:'me',radius:c.accuracy,color:C.sel,weight:1,fillColor:C.sel,fillOpacity:.1,interactive:false}).addTo(here);
+    L.circleMarker(p,{pane:'me',radius:8,color:'#fff',weight:3,fillColor:C.sel,fillOpacity:1,interactive:false}).addTo(here);
+    if(phone())sheet('');
+    map.setView(p,Math.max(map.getZoom(),c.accuracy>5000?10:12));
+  },e=>{asking=0;tell(T(e.code==1?'Location is blocked. Allow it for this site in your browser settings.':'Your location could not be found. Try again.'))},{enableHighAccuracy:true,timeout:15000});
+}
+finder.onAdd=()=>{
+  const d=el('div',{class:'leaflet-bar'}),b=el('button',{type:'button',id:'locate','aria-label':'Show my location'});
+  b.addEventListener('click',locate);d.append(b);L.DomEvent.disableClickPropagation(d);return d};
+finder.addTo(map);
 
 /* ---------- start ---------- */
 function busy(t){$('load').hidden=!t;$('load').textContent=t||''}
